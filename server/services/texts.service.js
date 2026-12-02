@@ -47,10 +47,20 @@ async function loadFile(lang) {
   return data;
 }
 
+let diskReadOnly = false;
 async function saveFile(lang, data) {
-  await mkdir(DIR, { recursive: true });
-  const sorted = Object.fromEntries(Object.entries(data).sort(([a], [b]) => a.localeCompare(b)));
-  await writeFile(join(DIR, `${lang}.json`), `${JSON.stringify(sorted, null, 2)}\n`);
+  cache.set(lang, data);
+  if (diskReadOnly) return;
+  try {
+    await mkdir(DIR, { recursive: true });
+    const sorted = Object.fromEntries(Object.entries(data).sort(([a], [b]) => a.localeCompare(b)));
+    await writeFile(join(DIR, `${lang}.json`), `${JSON.stringify(sorted, null, 2)}\n`);
+  } catch (e) {
+    // Vercel (serverless) has a read-only disk: keep new translations in memory only. Commit the files from
+    // `npm run translate` instead, so the deployed app has them all.
+    diskReadOnly = true;
+    console.warn(`[texts] cannot save translations to disk (${e.code ?? e.message}); keeping them in memory`);
+  }
 }
 
 /** Translate missing keys with Gemini, keep only answers whose {placeholders} survived. */

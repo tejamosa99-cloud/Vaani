@@ -43,9 +43,9 @@ export const env = Object.freeze({
 
   // --- Uploads ---
   maxAudioBytes: num(process.env.MAX_AUDIO_BYTES, 2 * 1024 * 1024), // ~20 s of speech is far below this
-  maxDocumentBytes: num(process.env.MAX_DOCUMENT_BYTES, 10 * 1024 * 1024),
+  maxDocumentBytes: num(process.env.MAX_DOCUMENT_BYTES, 4 * 1024 * 1024), // Vercel accepts at most 4.5 MB per request
   // "Show the strip" photos are shrunk in the browser to about 1 MB; this is a safety cap.
-  maxImageBytes: num(process.env.MAX_IMAGE_BYTES, 5 * 1024 * 1024),
+  maxImageBytes: num(process.env.MAX_IMAGE_BYTES, 4 * 1024 * 1024),
 
   // --- Demo-proofing --- true: /api/scan answers the 4 sample photos with fixed results (no Gemini call).
   useMockAi: process.env.USE_MOCK_AI === "true",

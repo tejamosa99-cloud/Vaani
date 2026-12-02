@@ -249,12 +249,26 @@ See `.env.example`. The important ones:
 | `MAX_IMAGE_BYTES` | `5242880` | Upper limit for a scan photo (the browser sends about 1 MB or less). |
 | `AI_LIMIT_PER_MINUTE` / `AI_LIMIT_PER_DAY` | `10` / `150` | Gemini-backed requests allowed per visitor (IP). Over the limit: "Too many requests right now". |
 | `AI_LIMIT_SERVER_PER_DAY` | `1500` | All visitors together, so a public link cannot use up the free quota. |
-| `TRUST_PROXY` | `1` | Proxies in front of the server (Render = 1, Vercel rewrite → Render = 2), so limits see the real visitor IP. |
+| `TRUST_PROXY` | `1` | Proxies in front of the server (Vercel = 1), so limits see the real visitor IP. |
 | `ALLOWED_ORIGINS` | `http://localhost:5173` | Comma-separated sites allowed to call the API (add the public URL). |
+
+## Deploy on Vercel
+
+Locally, `npm run dev` runs Vite (the app) and an Express server (the API); Vite forwards `/api/*` to it. On Vercel there is no long-running server, so the **same Express app runs as one serverless function**:
+
+- `api/index.js` exports `createApp()` from `server/app.js`. `vercel.json` sends every `/api/*` request to it (`maxDuration` 60 s, and `server/data/**` is bundled with it). Prompts, guardrails and routes are the same code locally and on Vercel.
+- One function, not one per endpoint, on purpose: the pharmacist queue, login sessions and rate limits are kept in memory and must be shared. (Vercel may still start a second copy under load; a real build would keep these in a database.)
+- The frontend only uses relative `/api/...` paths, and the key is never in a `VITE_` variable or in `dist/`.
+- Vercel's disk is read-only: translations made on the fly stay in memory. Commit the files in `server/data/translations/` (from `npm run translate`) so all languages work right away.
+- Vercel accepts at most 4.5 MB per request: "Show the strip" photos are shrunk in the browser (1280 px, JPEG 0.8), prescription photos over 1.5 MB to 2000 px, and anything still over 4 MB gets "This file is too large".
+
+**Environment variables on Vercel** (Settings → Environment Variables, then redeploy): `GEMINI_API_KEY` (required). Optional: `GEMINI_MODEL`, `GEMINI_FALLBACK_MODELS`, `GEMINI_LISTEN_MODELS`, `USE_MOCK_AI`, `PHARMACIST_PIN`, `AI_LIMIT_PER_MINUTE`, `AI_LIMIT_PER_DAY`, `AI_LIMIT_SERVER_PER_DAY`.
+
+**Check after a deploy:** open `https://<your-site>.vercel.app/api/health`. It should say `"ok": true, "hasKey": true` and the model name (never the key). `hasKey: false` = the variable is missing or the site was not redeployed after adding it. Errors are in Vercel → the project → Logs, e.g. `[gemini] failed: 429 rate limit / free quota used up` or `404 model not found – check GEMINI_MODEL`.
 
 ## Putting it online (public repo, public link)
 
-- **The key never goes in git.** `.env` is in `.gitignore`; only `.env.example` (empty key) is committed. On the host (e.g. Render), set `GEMINI_API_KEY` in its environment settings. The browser never sees it: every Gemini call is made by the server.
+- **The key never goes in git.** `.env` is in `.gitignore`; only `.env.example` (empty key) is committed. On Vercel, set `GEMINI_API_KEY` in Settings → Environment Variables. The browser never sees it: every Gemini call is made by the server.
 - If a key was ever pasted anywhere public, delete it in Google AI Studio and make a new one.
 - **Limits:** the AI routes (`/api/voice-order`, `/api/scan`, `/api/understand`, `/api/prescription-order`, `/api/speak`) are rate-limited per visitor and per day (`server/middleware/rate-limit.js`, no extra library). Translations (`/api/texts`) have a looser limit and are mostly served from the saved files in `server/data/translations/`, so commit those.
 - **Set a new `PHARMACIST_PIN`** on the host if strangers should not open the desk (the demo PIN `2468` is written in this README).

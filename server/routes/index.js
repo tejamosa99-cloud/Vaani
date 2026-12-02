@@ -9,7 +9,7 @@ import prescriptionOrderRoutes from "./prescription-order.routes.js";
 import { customerVerification, pharmacistDesk } from "./verification.routes.js";
 
 const router = Router();
-router.get("/health", (req, res) => res.json({ ok: true, ai: env.aiReady ? "gemini" : "missing_key", model: env.aiReady ? env.geminiModel : null, stt: env.sttProvider,
+router.get("/health", (req, res) => res.json({ ok: true, hasKey: env.aiReady, mock: env.useMockAi, ai: env.aiReady ? "gemini" : "missing_key", model: env.aiReady ? env.geminiModel : null, stt: env.sttProvider,
   // Can the server turn audio into text? (Gemini needs a key; the Sarvam provider is still a stub.) If not, the phone listens itself.
   sttReady: env.aiReady && env.sttProvider === "gemini",
   pharmacistDemoPin: env.pharmacistPin === "2468" }));

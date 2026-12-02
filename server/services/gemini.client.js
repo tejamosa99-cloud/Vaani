@@ -5,6 +5,7 @@ import { AppError } from "../utils/app-error.js";
 let client;
 function gemini() {
   if (!env.geminiApiKey) {
+    console.error("[gemini] GEMINI_API_KEY is missing (set it in .env locally, or in Vercel → Settings → Environment Variables)");
     throw new AppError("The AI is not set up yet. Add GEMINI_API_KEY to the .env file and restart.", { code: "AI_NOT_CONFIGURED", status: 503 });
   }
   return (client ??= new GoogleGenAI({ apiKey: env.geminiApiKey }));
@@ -12,15 +13,27 @@ function gemini() {
 
 export const RATE_LIMIT_MESSAGE = "Too many requests right now – try a sample or type your request.";
 
+// What went wrong, in words, for the server log (never the key itself).
+function why(error) {
+  const s = error?.status;
+  const msg = String(error?.message ?? "").slice(0, 300);
+  if (s === 429) return "429 rate limit / free quota used up";
+  if (s === 404) return `404 model not found – check GEMINI_MODEL / GEMINI_FALLBACK_MODELS (${msg})`;
+  if (s === 400 && /api key/i.test(msg)) return "400 API key not valid – check GEMINI_API_KEY";
+  if (s === 403) return `403 permission denied – the key cannot use this model or API (${msg})`;
+  if (s === 400) return `400 bad request (${msg})`;
+  return `${s ?? error?.name ?? "error"}: ${msg}`;
+}
+
 function toAppError(error) {
   if (error instanceof AppError) return error;
+  console.error("[gemini] failed:", why(error));
   if (error?.status === 429) {
     return new AppError(RATE_LIMIT_MESSAGE, { code: "AI_RATE_LIMITED", status: 429 });
   }
   if (error instanceof SyntaxError) {
     return new AppError("The AI answer could not be read. Please try again.", { code: "AI_BAD_JSON", status: 502, cause: error });
   }
-  console.error("[gemini]", error?.status ?? "", error?.message);
   return new AppError("The AI service is not responding right now. Try a sample or type your request.", { code: "AI_FAILED", status: 502, cause: error });
 }
 

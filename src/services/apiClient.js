@@ -25,6 +25,10 @@ export async function api(path, { method = "GET", json, body } = {}) {
   };
   const res = await fetch(`/api${path}`, { method, headers, body: json ? JSON.stringify(json) : body });
   const data = await res.json().catch(() => ({}));
-  if (!res.ok) throw new ApiError(data.message || `Request failed (${res.status})`, { code: data.error, status: res.status });
+  if (!res.ok) {
+    // Vercel refuses bodies over 4.5 MB before our server sees them (plain-text 413, no JSON).
+    const code = data.error ?? (res.status === 413 ? "PAYLOAD_TOO_LARGE" : undefined);
+    throw new ApiError(data.message || `Request failed (${res.status})`, { code, status: res.status });
+  }
   return data;
 }

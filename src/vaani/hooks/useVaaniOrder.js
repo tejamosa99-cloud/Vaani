@@ -3,7 +3,7 @@ import { useVoiceRecorder } from "./useVoiceRecorder.js";
 import { useBrowserListener } from "./useBrowserListener.js";
 import * as vaaniApi from "../services/vaaniApi.js";
 import { MIN_RECORDING_MS, languageByCode } from "../constants/languages.js";
-import { ACCEPTED_DOCUMENT_TYPES, MAX_DOCUMENT_BYTES, PREVIEWABLE_IMAGE } from "../constants/uploads.js";
+import { ACCEPTED_DOCUMENT_TYPES, MAX_DOCUMENT_BYTES, PREVIEWABLE_IMAGE, SHRINK_PHOTO_OVER_BYTES } from "../constants/uploads.js";
 import { storage } from "../../services/storage.js";
 import { browserStt } from "../speech/browserStt.js";
 import { getAppLang, loadTexts, shortLang, useAppLang } from "../i18n.js";
@@ -100,6 +100,7 @@ export function useVaaniOrder(profile) {
 
   const failFrom = useCallback((e, fallback) => {
     if (e?.code === "AI_RATE_LIMITED") fail("err.tooMany", "err.tooManySub", e.code);
+    else if (e?.status === 413 || /TOO_LARGE$/.test(e?.code ?? "")) fail("err.tooLarge", "err.tooLargeSub", e.code);
     else fail(fallback.title, fallback.detail, e?.code);
   }, [fail]);
 
@@ -202,10 +203,15 @@ export function useVaaniOrder(profile) {
     return understandText(text, opts);
   }, [understandText]);
 
-  const submitPrescription = useCallback(async (file) => {
+  const submitPrescription = useCallback(async (picked) => {
     setSource("prescription");
     setResult(null);
-    if (!ACCEPTED_DOCUMENT_TYPES.test(file.type)) return fail("err.notPhotoOrPdf", "err.notPhotoOrPdfSub");
+    if (!ACCEPTED_DOCUMENT_TYPES.test(picked.type)) return fail("err.notPhotoOrPdf", "err.notPhotoOrPdfSub");
+    // A phone photo is often 3–8 MB: shrink it (long side 2000 px, still sharp enough to read) so it fits Vercel's limit.
+    let file = picked;
+    if (PREVIEWABLE_IMAGE.test(picked.type) && picked.size > SHRINK_PHOTO_OVER_BYTES) {
+      try { file = new File([await toJpeg(picked, { maxSide: 2000, quality: 0.85 })], "prescription.jpg", { type: "image/jpeg" }); } catch { /* keep the original */ }
+    }
     if (file.size > MAX_DOCUMENT_BYTES) return fail("err.tooLarge", "err.tooLargeSub");
     fileRef.current = file;
     setUpload({ name: file.name, previewUrl: PREVIEWABLE_IMAGE.test(file.type) ? URL.createObjectURL(file) : null });
