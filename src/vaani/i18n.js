@@ -6,7 +6,7 @@
  */
 import { useSyncExternalStore } from "react";
 import { REVIEWED, SOURCE, fill } from "../../shared/texts.js";
-import { languageInfo, normalizeLang } from "../../shared/languages.js";
+import { LANGUAGES, languageInfo, normalizeLang } from "../../shared/languages.js";
 import { api } from "../services/apiClient.js";
 import { storage } from "../services/storage.js";
 
@@ -76,13 +76,15 @@ export const useAppLang = () => useSyncExternalStore((cb) => { langListeners.add
 const VOICE_KEY = "aarogya.chosenByVoice";
 let langChoice = { chosen: storage.get(APP_LANG_KEY) != null, byVoice: storage.get(VOICE_KEY) === "1" };
 
-/** The three languages offered on the very first screen, in this order. */
-export const FIRST_LAUNCH_LANGS = ["te", "hi", "en"];
-
-/** The phone/browser language if it is one of the three, else English. */
+/** The phone/browser language if the app has it (any of the 23), else English. */
 export function deviceLang() {
-  const code = normalizeLang(typeof navigator !== "undefined" ? navigator.language : "");
-  return FIRST_LAUNCH_LANGS.includes(code) ? code : "en";
+  return normalizeLang(typeof navigator !== "undefined" ? navigator.language : "") ?? "en";
+}
+
+/** First-launch order: the phone's language, then Telugu, Hindi, English, then the rest. */
+export function firstLaunchOrder() {
+  const first = [...new Set([deviceLang(), "te", "hi", "en"])];
+  return [...first.map(languageInfo), ...LANGUAGES.filter((l) => !first.includes(l.code))];
 }
 
 /** The first-launch choice (by tap, or by voice after she confirmed it). */

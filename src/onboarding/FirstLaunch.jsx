@@ -1,36 +1,42 @@
-import { useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { HOST_BRAND } from "../host/config.js";
-import { CheckIcon, LogoMark } from "../ui/icons.jsx";
-import { langNative, t, chooseFirstLanguage, deviceLang, FIRST_LAUNCH_LANGS } from "../vaani/i18n.js";
+import { LogoMark } from "../ui/icons.jsx";
+import { LanguageGrid } from "../host/components/LanguageButton.jsx";
+import { t, tr, loadTexts, useTexts, chooseFirstLanguage, deviceLang, firstLaunchOrder } from "../vaani/i18n.js";
+import "../host/components/host.css";
 import "./onboarding.css";
 
 /**
- * The very first screen, before login, when no language is saved yet.
- * The title is shown in all three languages; each button is written in its own script.
- * The phone's language is pre-selected; she can change it, then tap Continue.
+ * The very first screen, before login, when no language is saved yet. Every language the app speaks
+ * (22 scheduled Indian languages + English), each in its own script. The phone's language comes first
+ * and is pre-selected; she can change it, then tap Continue (always visible at the bottom).
  */
 export default function FirstLaunch() {
-  const [picked, setPicked] = useState(deviceLang);
+  useTexts(); // re-render when a language's texts arrive
+  const phone = useMemo(deviceLang, []);
+  const list = useMemo(firstLaunchOrder, []);
+  const [picked, setPicked] = useState(phone);
+
+  // Telugu/Hindi texts are built in; other languages' texts come from the server (saved translations).
+  useEffect(() => { loadTexts(phone); }, [phone]);
+  useEffect(() => { loadTexts(picked); }, [picked]);
+
+  // The title in English, Telugu and Hindi, plus the phone's language when it is another one.
+  const titles = [...new Set(["en", "te", "hi", phone])]
+    .map((l) => ({ l, text: tr("first.title", l) }))
+    .filter((x) => x.text);
 
   return (
     <main className="ob">
-      <div className="ob-card">
+      <div className="ob-page">
         <div className="ob-brand"><LogoMark /> <span>{HOST_BRAND.name}</span></div>
-
         <h1 className="ob-title" id="ob-title">
-          {["en", "te", "hi"].map((l) => <span key={l} lang={l}>{t("first.title", l)}</span>)}
+          {titles.map(({ l, text }) => <span key={l} lang={l}>{text}</span>)}
         </h1>
+        <LanguageGrid list={list} value={picked} onPick={setPicked} labelledBy="ob-title" />
+      </div>
 
-        <div className="ob-langs" role="radiogroup" aria-labelledby="ob-title">
-          {FIRST_LAUNCH_LANGS.map((l) => (
-            <button key={l} type="button" role="radio" aria-checked={picked === l} lang={l}
-              className={`ob-lang ${picked === l ? "on" : ""}`} onClick={() => setPicked(l)}>
-              <span>{langNative(l)}</span>
-              {picked === l && <span className="ob-tick" aria-hidden><CheckIcon size={26} /></span>}
-            </button>
-          ))}
-        </div>
-
+      <div className="ob-bar">
         <button type="button" className="btn btn-primary btn-lg btn-block ob-continue" lang={picked}
           onClick={() => chooseFirstLanguage(picked)}>
           {t("first.continue", picked)}

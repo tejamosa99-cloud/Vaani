@@ -25,12 +25,12 @@
 .lang-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; margin-bottom: 18px; }
 .lang-head h2 { font-size: 26px; margin-bottom: 4px; }
 .lang-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
-.lang-opt { position: relative; display: flex; flex-direction: column; align-items: flex-start; gap: 2px; min-height: 76px; padding: 12px 14px; border: 2px solid var(--line); border-radius: var(--radius); background: var(--surface); text-align: left; }
+.lang-opt { position: relative; display: flex; flex-direction: column; align-items: flex-start; gap: 2px; min-height: 76px; padding: 12px 14px; border: 2px solid var(--line); border-radius: var(--radius); background: var(--surface); text-align: start; }
 .lang-opt b { font-size: 22px; line-height: 1.25; }
 .lang-opt small { font-size: 15px; color: var(--ink-muted); }
 .lang-opt:hover { border-color: var(--brand); }
 .lang-opt.on { border-color: var(--brand); background: var(--brand-tint); }
-.lang-tick { position: absolute; top: 8px; right: 8px; width: 28px; height: 28px; border-radius: 50%; background: var(--brand); color: #fff; display: grid; place-items: center; }
+.lang-tick { position: absolute; top: 8px; inset-inline-end: 8px; width: 28px; height: 28px; border-radius: 50%; background: var(--brand); color: #fff; display: grid; place-items: center; }
 @media (min-width: 760px) { .lang-backdrop { align-items: center; padding: 24px; } .lang-sheet { border-radius: var(--radius-lg); } }
 @media (max-width: 520px) { .hd-lang span { max-width: 5.5em; } .lang-grid { grid-template-columns: 1fr 1fr; } }
 .hd-count { background: var(--brand); color: #fff; border-radius: 999px; min-width: 30px; height: 30px; padding: 0 8px; display: grid; place-items: center; font-size: 16px; }
