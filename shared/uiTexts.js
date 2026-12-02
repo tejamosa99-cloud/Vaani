@@ -5,7 +5,21 @@
  * server/data/translations/<lang>.json, and reviewable there. The pharmacist desk stays in English.
  * Keys: max 40 characters. {placeholders} are filled in by code.
  */
+/**
+ * FIRST LAUNCH (language screen, login, restart demo): English, Telugu and Hindi side by side, so the
+ * Telugu and Hindi can be reviewed and edited here. Short, simple words for older users. These are merged
+ * into UI / UI_TE / UI_HI below; other languages are machine-translated from the English like every label.
+ */
+export const FIRST_LAUNCH = {
+  "first.title":    { en: "Choose your language",   te: "మీ భాష ఎంచుకోండి",           hi: "अपनी भाषा चुनें" },
+  "first.continue": { en: "Continue",               te: "కొనసాగించండి",                hi: "आगे बढ़ें" },
+  "first.restart":  { en: "Restart demo",           te: "డెమో మళ్ళీ మొదలుపెట్టండి",      hi: "डेमो फिर से शुरू करें" },
+};
+const firstLaunchIn = (lang) => Object.fromEntries(Object.entries(FIRST_LAUNCH).map(([key, t]) => [key, t[lang]]));
+
 export const UI = {
+  ...firstLaunchIn("en"),
+
   // ---------- Header ----------
   "home.login": "Log in",
   "home.cart": "Cart",
@@ -341,6 +355,7 @@ export const UI = {
 
 /** Telugu labels written by hand (the machine translation got these wrong). */
 export const UI_TE = {
+  ...firstLaunchIn("te"),
   "ui.exampleSay": "నా BP మాత్రలు మళ్ళీ పంపండి",
   "home.showStrip": "స్ట్రిప్ చూపించండి",
   "ui.pharmacistCheck": "ఫార్మసిస్ట్ తనిఖీ",
@@ -351,6 +366,7 @@ export const UI_TE = {
 
 /** Hindi labels that were already hand-written for the home screen (Kamla ji). */
 export const UI_HI = {
+  ...firstLaunchIn("hi"),
   "home.installTitle": "आरोग्य को अपने फ़ोन की होम स्क्रीन पर रखिए",
   "home.installSub": "बाकी ऐप की तरह एक बार छूकर खोलिए।",
   "home.installBtn": "होम स्क्रीन पर जोड़ें",

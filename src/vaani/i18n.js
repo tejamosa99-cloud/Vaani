@@ -71,6 +71,37 @@ export function setAppLang(code) {
 
 export const useAppLang = () => useSyncExternalStore((cb) => { langListeners.add(cb); return () => langListeners.delete(cb); }, () => appLang);
 
+// ---------- First launch: has she chosen a language yet, and how? ----------
+// Saved on the device; if storage is blocked, it is still kept here for this session.
+const VOICE_KEY = "aarogya.chosenByVoice";
+let langChoice = { chosen: storage.get(APP_LANG_KEY) != null, byVoice: storage.get(VOICE_KEY) === "1" };
+
+/** The three languages offered on the very first screen, in this order. */
+export const FIRST_LAUNCH_LANGS = ["te", "hi", "en"];
+
+/** The phone/browser language if it is one of the three, else English. */
+export function deviceLang() {
+  const code = normalizeLang(typeof navigator !== "undefined" ? navigator.language : "");
+  return FIRST_LAUNCH_LANGS.includes(code) ? code : "en";
+}
+
+/** The first-launch choice (by tap, or by voice after she confirmed it). */
+export function chooseFirstLanguage(code, { byVoice = false } = {}) {
+  langChoice = { chosen: true, byVoice };
+  storage.set(VOICE_KEY, byVoice ? "1" : null);
+  setAppLang(code); // saves the language and notifies every screen
+}
+
+/** "Restart demo": forget the language choice, so the first-launch screen shows again. */
+export function resetLanguageChoice() {
+  langChoice = { chosen: false, byVoice: false };
+  storage.set(VOICE_KEY, null);
+  setAppLang("en");
+  storage.set(APP_LANG_KEY, null);
+}
+
+export const useLangChoice = () => useSyncExternalStore((cb) => { langListeners.add(cb); return () => langListeners.delete(cb); }, () => langChoice);
+
 /** u("key", vars) in the app's language (English until a translation arrives). Re-renders on change. */
 export function useUi() {
   const lang = useAppLang();

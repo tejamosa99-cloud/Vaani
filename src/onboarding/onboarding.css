@@ -1,0 +1,18 @@
+/* First launch: language screen (and, later, login). Same tokens as the rest of the app: big, plain, high contrast. */
+.ob { min-height: 100vh; min-height: 100dvh; display: grid; place-items: center; padding: 24px 16px; background: var(--bg); }
+.ob-card { width: 100%; max-width: 520px; display: flex; flex-direction: column; gap: 24px; }
+.ob-brand { display: flex; align-items: center; justify-content: center; gap: 10px; font-size: 26px; font-weight: 700; color: var(--brand-ink); }
+
+.ob-title { margin: 0; display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center; font-size: clamp(24px, 6vw, 32px); line-height: 1.35; color: var(--ink); }
+
+.ob-langs { display: flex; flex-direction: column; gap: 14px; }
+.ob-lang { position: relative; display: flex; align-items: center; justify-content: center; min-height: 88px; padding: 0 64px;
+  font: inherit; font-size: clamp(28px, 7vw, 34px); font-weight: 700; color: var(--brand-ink);
+  background: var(--surface); border: 3px solid var(--line); border-radius: var(--radius-lg); box-shadow: var(--shadow-card); cursor: pointer; }
+.ob-lang:hover { border-color: var(--brand); }
+.ob-lang.on { background: var(--brand); border-color: var(--brand-dark); color: #fff; }
+.ob-tick { position: absolute; right: 20px; top: 50%; transform: translateY(-50%); display: grid; place-items: center;
+  width: 40px; height: 40px; border-radius: 50%; background: #fff; color: var(--brand); }
+.ob-lang:focus-visible, .ob-continue:focus-visible { outline: 4px solid var(--focus); outline-offset: 3px; }
+
+.ob .ob-continue { min-height: 76px; font-size: 26px; }
