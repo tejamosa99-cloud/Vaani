@@ -10,7 +10,8 @@
  * Product names and "used for" lines use keys "p:<id>:name" and "p:<id>:usedFor"; their English
  * sources come from the catalog.
  */
-import { UI, UI_HI, UI_TE } from "./uiTexts.js";
+import { UI, UI_HI, UI_TE, firstLaunchIn } from "./uiTexts.js";
+import { LANGUAGE_CODES } from "./languages.js";
 
 export const SOURCE = {
   ...UI, // every label of the customer app (shared/uiTexts.js)
@@ -87,6 +88,8 @@ export const SOURCE = {
 
 /** Hand-written translations (reviewed). These always win over machine translations. */
 export const REVIEWED = {
+  // The first-launch screen's texts in every other language (shared/uiTexts.js FIRST_LAUNCH).
+  ...Object.fromEntries(LANGUAGE_CODES.filter((l) => !["en", "te", "hi"].includes(l)).map((l) => [l, firstLaunchIn(l)])),
   te: {
     ...UI_TE,
     outOfScope: "నేను మీ మందులు ఆర్డర్ చేయడంలో మాత్రమే సహాయం చేయగలను.",

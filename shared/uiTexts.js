@@ -6,16 +6,71 @@
  * Keys: max 40 characters. {placeholders} are filled in by code.
  */
 /**
- * FIRST LAUNCH (language screen, login, restart demo): English, Telugu and Hindi side by side, so the
- * Telugu and Hindi can be reviewed and edited here. Short, simple words for older users. These are merged
- * into UI / UI_TE / UI_HI below; other languages are machine-translated from the English like every label.
+ * FIRST LAUNCH (language screen, login, restart demo): every language side by side, so the Telugu and Hindi
+ * can be reviewed and edited here. Short, simple words for older users. Merged into UI / UI_TE / UI_HI below
+ * and into REVIEWED (shared/texts.js) for the other languages.
+ *
+ * The language screen's title and Continue button are written here in ALL 23 languages, so the very first
+ * screen never waits for (or depends on) a Gemini translation. Only Telugu and Hindi have been checked by
+ * us; the others still need a native speaker's check (marked "check"). A key with only en/te/hi is
+ * machine-translated for the other languages, like every other label.
  */
 export const FIRST_LAUNCH = {
-  "first.title":    { en: "Choose your language",   te: "మీ భాష ఎంచుకోండి",           hi: "अपनी भाषा चुनें" },
-  "first.continue": { en: "Continue",               te: "కొనసాగించండి",                hi: "आगे बढ़ें" },
-  "first.restart":  { en: "Restart demo",           te: "డెమో మళ్ళీ మొదలుపెట్టండి",      hi: "डेमो फिर से शुरू करें" },
+  "first.title": {
+    en: "Choose your language",
+    te: "మీ భాష ఎంచుకోండి",
+    hi: "अपनी भाषा चुनें",
+    bn: "আপনার ভাষা বেছে নিন", // check
+    mr: "तुमची भाषा निवडा", // check
+    ta: "உங்கள் மொழியைத் தேர்ந்தெடுங்கள்", // check
+    ur: "اپنی زبان چنیں", // check
+    gu: "તમારી ભાષા પસંદ કરો", // check
+    kn: "ನಿಮ್ಮ ಭಾಷೆಯನ್ನು ಆಯ್ಕೆ ಮಾಡಿ", // check
+    or: "ଆପଣଙ୍କ ଭାଷା ବାଛନ୍ତୁ", // check
+    ml: "നിങ്ങളുടെ ഭാഷ തിരഞ്ഞെടുക്കൂ", // check
+    pa: "ਆਪਣੀ ਭਾਸ਼ਾ ਚੁਣੋ", // check
+    as: "আপোনাৰ ভাষা বাছনি কৰক", // check
+    mai: "अपन भाषा चुनू", // check
+    sat: "ᱟᱢᱟᱜ ᱯᱟᱹᱨᱥᱤ ᱵᱟᱪᱷᱟᱣ ᱢᱮ", // check
+    ks: "پنٕنۍ زبان ژارِو", // check
+    ne: "आफ्नो भाषा छान्नुहोस्", // check
+    kok: "तुमची भास वेंचात", // check
+    sd: "پنهنجي ٻولي چونڊيو", // check
+    doi: "अपनी भाशा चुनो", // check
+    mni: "ꯅꯍꯥꯛꯀꯤ ꯂꯣꯜ ꯈꯅꯕꯤꯌꯨ", // check
+    brx: "नोंथांनि राव सायख", // check
+    sa: "स्वभाषां चिनोतु", // check
+  },
+  "first.continue": {
+    en: "Continue",
+    te: "కొనసాగించండి",
+    hi: "आगे बढ़ें",
+    bn: "এগিয়ে যান", // check
+    mr: "पुढे चला", // check
+    ta: "தொடருங்கள்", // check
+    ur: "آگے بڑھیں", // check
+    gu: "આગળ વધો", // check
+    kn: "ಮುಂದುವರಿಸಿ", // check
+    or: "ଆଗକୁ ବଢ଼ନ୍ତୁ", // check
+    ml: "തുടരുക", // check
+    pa: "ਅੱਗੇ ਵਧੋ", // check
+    as: "আগবাঢ়ক", // check
+    mai: "आगाँ बढ़ू", // check
+    sat: "ᱞᱟᱦᱟᱜ ᱢᱮ", // check
+    ks: "برونٹھ کُن پَکِو", // check
+    ne: "अगाडि बढ्नुहोस्", // check
+    kok: "फुडें वचात", // check
+    sd: "اڳتي وڌو", // check
+    doi: "अग्गें बधो", // check
+    mni: "ꯃꯈꯥ ꯆꯠꯊꯕꯤꯌꯨ", // check
+    brx: "सिगाङाव थां", // check
+    sa: "अग्रे गच्छतु", // check
+  },
+  "first.restart": { en: "Restart demo", te: "డెమో మళ్ళీ మొదలుపెట్టండి", hi: "डेमो फिर से शुरू करें" },
 };
-const firstLaunchIn = (lang) => Object.fromEntries(Object.entries(FIRST_LAUNCH).map(([key, t]) => [key, t[lang]]));
+/** The first-launch texts written here for one language (keys without that language are left out). */
+export const firstLaunchIn = (lang) =>
+  Object.fromEntries(Object.entries(FIRST_LAUNCH).filter(([, t]) => t[lang]).map(([key, t]) => [key, t[lang]]));
 
 export const UI = {
   ...firstLaunchIn("en"),
