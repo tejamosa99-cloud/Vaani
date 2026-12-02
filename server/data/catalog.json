@@ -1,0 +1,3101 @@
+[
+  {
+    "id": "p001",
+    "name": "Dolo 650 Tablet",
+    "generic": "Paracetamol 650mg",
+    "form": "tablet",
+    "packSize": "strip of 15 tablets",
+    "mrp": 33.6,
+    "price": 30.24,
+    "rx": false,
+    "category": "Fever",
+    "aliases": [
+      "dolo",
+      "paracetamol",
+      "fever tablet",
+      "bukhar ki goli"
+    ],
+    "nameNative": {
+      "te": "డోలో 650",
+      "hi": "डोलो 650"
+    },
+    "usedFor": {
+      "en": "This is your fever and body pain tablet.",
+      "te": "ఇది మీ జ్వరం, ఒళ్ళు నొప్పుల మాత్ర.",
+      "hi": "यह आपकी बुखार और बदन दर्द की गोली है।"
+    },
+    "pill": {
+      "shape": "oblong",
+      "color": "#ffffff"
+    },
+    "packType": "strip",
+    "tabletsPerPack": 15,
+    "controlled": false,
+    "say": [
+      "డోలో",
+      "डोलो"
+    ]
+  },
+  {
+    "id": "p002",
+    "name": "Crocin Advance Tablet",
+    "generic": "Paracetamol 500mg",
+    "form": "tablet",
+    "packSize": "strip of 20 tablets",
+    "mrp": 26.5,
+    "price": 24.38,
+    "rx": false,
+    "category": "Fever",
+    "aliases": [
+      "crocin",
+      "paracetamol 500"
+    ],
+    "nameNative": {
+      "te": "క్రోసిన్ అడ్వాన్స్",
+      "hi": "क्रोसिन एडवांस"
+    },
+    "usedFor": {
+      "en": "For fever and pain.",
+      "te": "జ్వరం, నొప్పికి.",
+      "hi": "बुखार और दर्द के लिए।"
+    },
+    "packType": "strip",
+    "tabletsPerPack": 20,
+    "pill": {
+      "shape": "oblong",
+      "color": "#ffffff"
+    },
+    "say": [
+      "క్రోసిన్",
+      "क्रोसिन"
+    ],
+    "controlled": false
+  },
+  {
+    "id": "p003",
+    "name": "Pan 40 Tablet",
+    "generic": "Pantoprazole 40mg",
+    "form": "tablet",
+    "packSize": "strip of 15 tablets",
+    "mrp": 228.0,
+    "price": 193.8,
+    "rx": true,
+    "category": "Acidity",
+    "aliases": [
+      "pan",
+      "pantoprazole",
+      "gas ki goli"
+    ],
+    "nameNative": {
+      "te": "పాన్ 40",
+      "hi": "पैन 40"
+    },
+    "usedFor": {
+      "en": "For acidity and gas.",
+      "te": "ఎసిడిటీ, గ్యాస్‌కు.",
+      "hi": "एसिडिटी और गैस के लिए।"
+    },
+    "packType": "strip",
+    "tabletsPerPack": 15,
+    "pill": {
+      "shape": "oval",
+      "color": "#f3d36b"
+    },
+    "say": [
+      "పాన్ 40",
+      "पैन 40"
+    ],
+    "controlled": false
+  },
+  {
+    "id": "p004",
+    "name": "Digene Antacid Gel Mint",
+    "generic": "Antacid",
+    "form": "syrup",
+    "packSize": "bottle of 200 ml",
+    "mrp": 165.0,
+    "price": 148.5,
+    "rx": false,
+    "category": "Acidity",
+    "aliases": [
+      "digene",
+      "antacid",
+      "acidity syrup"
+    ],
+    "nameNative": {
+      "te": "డైజీన్ జెల్",
+      "hi": "डाइजीन जेल"
+    },
+    "usedFor": {
+      "en": "For acidity and gas.",
+      "te": "ఎసిడిటీ, గ్యాస్‌కు.",
+      "hi": "एसिडिटी और गैस के लिए।"
+    },
+    "packType": "syrup",
+    "packAmount": "200 ml",
+    "say": [
+      "డైజీన్",
+      "डाइजीन",
+      "डायजीन"
+    ],
+    "controlled": false
+  },
+  {
+    "id": "p005",
+    "name": "Cetirizine 10mg Tablet",
+    "generic": "Cetirizine 10mg",
+    "form": "tablet",
+    "packSize": "strip of 10 tablets",
+    "mrp": 22.0,
+    "price": 18.7,
+    "rx": false,
+    "category": "Cold & Allergy",
+    "aliases": [
+      "cetirizine",
+      "allergy tablet",
+      "cetzine"
+    ],
+    "nameNative": {
+      "te": "సెటిరిజిన్",
+      "hi": "सेटिरिज़िन"
+    },
+    "usedFor": {
+      "en": "For allergy, sneezing and runny nose.",
+      "te": "అలర్జీ, తుమ్ములు, ముక్కు కారడానికి.",
+      "hi": "एलर्जी, छींक और बहती नाक के लिए।"
+    },
+    "packType": "strip",
+    "tabletsPerPack": 10,
+    "pill": {
+      "shape": "oblong",
+      "color": "#ffffff"
+    },
+    "say": [
+      "సెటిరిజిన్",
+      "सेटिरिज़िन",
+      "सेटिरिजिन"
+    ],
+    "controlled": false
+  },
+  {
+    "id": "p006",
+    "name": "Vicks VapoRub",
+    "generic": "Menthol, Camphor, Eucalyptus oil",
+    "form": "balm",
+    "packSize": "jar of 50 ml",
+    "mrp": 160.0,
+    "price": 152.0,
+    "rx": false,
+    "category": "Cold & Allergy",
+    "aliases": [
+      "vicks",
+      "vapourub",
+      "balm"
+    ],
+    "nameNative": {
+      "te": "విక్స్ వేపోరబ్",
+      "hi": "विक्स वेपोरब"
+    },
+    "usedFor": {
+      "en": "For cold and blocked nose. Only for the skin.",
+      "te": "జలుబు, ముక్కు దిబ్బడకు. చర్మం మీద మాత్రమే రాయాలి.",
+      "hi": "सर्दी और बंद नाक के लिए। सिर्फ़ त्वचा पर लगाएँ।"
+    },
+    "packType": "jar",
+    "packAmount": "50 ml",
+    "say": [
+      "విక్స్",
+      "विक्स"
+    ],
+    "controlled": false
+  },
+  {
+    "id": "p007",
+    "name": "Electral ORS Powder Orange",
+    "generic": "Oral Rehydration Salts",
+    "form": "sachet",
+    "packSize": "sachet of 21.8 gm",
+    "mrp": 22.0,
+    "price": 21.0,
+    "rx": false,
+    "category": "Hydration",
+    "aliases": [
+      "ors",
+      "electral",
+      "glucose powder"
+    ],
+    "nameNative": {
+      "te": "ఎలక్ట్రాల్ ORS",
+      "hi": "इलेक्ट्रल ORS"
+    },
+    "usedFor": {
+      "en": "For weakness from loose motions or heat. Mix in water.",
+      "te": "విరేచనాలు, ఎండ వల్ల నీరసానికి. నీళ్లలో కలపండి.",
+      "hi": "दस्त या गर्मी की कमज़ोरी के लिए। पानी में घोलें।"
+    },
+    "packType": "sachet",
+    "packAmount": "21.8 g",
+    "say": [
+      "ఎలక్ట్రాల్",
+      "ఓఆర్ఎస్",
+      "इलेक्ट्रल",
+      "ओआरएस"
+    ],
+    "controlled": false
+  },
+  {
+    "id": "p008",
+    "name": "Volini Pain Relief Spray",
+    "generic": "Diclofenac",
+    "form": "spray",
+    "packSize": "can of 40 gm",
+    "mrp": 185.0,
+    "price": 166.5,
+    "rx": false,
+    "category": "Body Pain",
+    "aliases": [
+      "volini",
+      "pain spray",
+      "dard ka spray"
+    ],
+    "nameNative": {
+      "te": "వోలిని స్ప్రే",
+      "hi": "वॉलिनी स्प्रे"
+    },
+    "usedFor": {
+      "en": "For muscle and joint pain. Only for the skin.",
+      "te": "కండరాలు, కీళ్ల నొప్పులకు. చర్మం మీద మాత్రమే.",
+      "hi": "मांसपेशियों और जोड़ों के दर्द के लिए। सिर्फ़ त्वचा पर।"
+    },
+    "packType": "spray",
+    "packAmount": "40 g",
+    "say": [
+      "వోలిని",
+      "वॉलिनी",
+      "वोलिनी"
+    ],
+    "controlled": false
+  },
+  {
+    "id": "p009",
+    "name": "Shelcal 500 Tablet",
+    "generic": "Calcium + Vitamin D3",
+    "form": "tablet",
+    "packSize": "strip of 15 tablets",
+    "mrp": 132.0,
+    "price": 112.2,
+    "rx": false,
+    "category": "Vitamins",
+    "aliases": [
+      "shelcal",
+      "calcium tablet"
+    ],
+    "nameNative": {
+      "te": "షెల్కాల్ 500",
+      "hi": "शेलकैल 500"
+    },
+    "usedFor": {
+      "en": "Calcium for strong bones.",
+      "te": "ఎముకల బలానికి కాల్షియం.",
+      "hi": "मज़बूत हड्डियों के लिए कैल्शियम।"
+    },
+    "packType": "strip",
+    "tabletsPerPack": 15,
+    "pill": {
+      "shape": "oblong",
+      "color": "#ffffff"
+    },
+    "say": [
+      "షెల్కాల్",
+      "शेलकैल"
+    ],
+    "controlled": false
+  },
+  {
+    "id": "p010",
+    "name": "Azithral 500 Tablet",
+    "generic": "Azithromycin 500mg",
+    "form": "tablet",
+    "packSize": "strip of 5 tablets",
+    "mrp": 119.5,
+    "price": 101.6,
+    "rx": true,
+    "category": "Antibiotics",
+    "aliases": [
+      "azithral",
+      "azithromycin",
+      "azee"
+    ],
+    "nameNative": {
+      "te": "అజిత్రాల్ 500",
+      "hi": "एज़िथ्रल 500"
+    },
+    "usedFor": {
+      "en": "An antibiotic. Only with a doctor's prescription.",
+      "te": "యాంటీబయాటిక్. డాక్టర్ ప్రిస్క్రిప్షన్‌తో మాత్రమే.",
+      "hi": "एंटीबायोटिक। सिर्फ़ डॉक्टर के पर्चे पर।"
+    },
+    "packType": "strip",
+    "tabletsPerPack": 5,
+    "pill": {
+      "shape": "oblong",
+      "color": "#ffffff"
+    },
+    "say": [
+      "అజిత్రాల్",
+      "एज़िथ्रल",
+      "अजिथ्रल"
+    ],
+    "controlled": false
+  },
+  {
+    "id": "p011",
+    "name": "Glycomet 500 Tablet",
+    "generic": "Metformin 500mg",
+    "form": "tablet",
+    "packSize": "strip of 20 tablets",
+    "mrp": 34.0,
+    "price": 28.9,
+    "rx": true,
+    "category": "Diabetes",
+    "aliases": [
+      "glycomet",
+      "metformin",
+      "sugar ki goli"
+    ],
+    "nameNative": {
+      "te": "గ్లైకోమెట్ 500",
+      "hi": "ग्लाइकोमेट 500"
+    },
+    "usedFor": {
+      "en": "This is your sugar (diabetes) tablet.",
+      "te": "ఇది మీ షుగర్ (మధుమేహం) మాత్ర.",
+      "hi": "यह आपकी शुगर (डायबिटीज़) की गोली है।"
+    },
+    "pill": {
+      "shape": "round",
+      "color": "#ffffff"
+    },
+    "packType": "strip",
+    "tabletsPerPack": 20,
+    "controlled": false,
+    "say": [
+      "గ్లైకోమెట్",
+      "ग्लाइकोमेट"
+    ]
+  },
+  {
+    "id": "p012",
+    "name": "Benadryl Cough Syrup",
+    "generic": "Diphenhydramine",
+    "form": "syrup",
+    "packSize": "bottle of 150 ml",
+    "mrp": 142.0,
+    "price": 127.8,
+    "rx": false,
+    "category": "Cold & Allergy",
+    "aliases": [
+      "benadryl",
+      "cough syrup",
+      "khansi ki dawai"
+    ],
+    "nameNative": {
+      "te": "బెనాడ్రిల్ దగ్గు సిరప్",
+      "hi": "बेनाड्रिल कफ़ सिरप"
+    },
+    "usedFor": {
+      "en": "For cough.",
+      "te": "దగ్గుకు.",
+      "hi": "खाँसी के लिए।"
+    },
+    "packType": "syrup",
+    "packAmount": "150 ml",
+    "say": [
+      "బెనాడ్రిల్",
+      "దగ్గు సిరప్",
+      "बेनाड्रिल",
+      "कफ सिरप",
+      "खाँसी की दवाई"
+    ],
+    "controlled": false
+  },
+  {
+    "id": "p013",
+    "name": "Moov Pain Relief Cream",
+    "generic": "Diclofenac, Menthol, Methyl Salicylate",
+    "form": "cream",
+    "packSize": "tube of 50 gm",
+    "mrp": 199.0,
+    "price": 179.1,
+    "rx": false,
+    "category": "Body Pain",
+    "aliases": [
+      "moov",
+      "back pain cream",
+      "kamar dard"
+    ],
+    "nameNative": {
+      "te": "మూవ్ క్రీమ్",
+      "hi": "मूव क्रीम"
+    },
+    "usedFor": {
+      "en": "For back and joint pain. Only for the skin.",
+      "te": "నడుము, కీళ్ల నొప్పులకు. చర్మం మీద మాత్రమే.",
+      "hi": "कमर और जोड़ों के दर्द के लिए। सिर्फ़ त्वचा पर।"
+    },
+    "packType": "tube",
+    "packAmount": "50 g",
+    "say": [
+      "మూవ్",
+      "मूव"
+    ],
+    "controlled": false
+  },
+  {
+    "id": "p014",
+    "name": "Waxsol Ear Drops",
+    "generic": "Docusate Sodium",
+    "form": "drops",
+    "packSize": "bottle of 10 ml",
+    "mrp": 98.0,
+    "price": 88.2,
+    "rx": false,
+    "category": "Ear Care",
+    "aliases": [
+      "waxsol",
+      "ear wax drops",
+      "kaan ki dawai"
+    ],
+    "nameNative": {
+      "te": "వాక్సాల్ చెవి చుక్కలు",
+      "hi": "वैक्सोल कान की बूँदें"
+    },
+    "usedFor": {
+      "en": "To soften ear wax. Only for the ear.",
+      "te": "చెవిలో గులిమి మెత్తబడటానికి. చెవిలో మాత్రమే.",
+      "hi": "कान का मैल नरम करने के लिए। सिर्फ़ कान में।"
+    },
+    "packType": "drops",
+    "packAmount": "10 ml",
+    "say": [
+      "వాక్సాల్",
+      "वैक्सोल"
+    ],
+    "controlled": false
+  },
+  {
+    "id": "p015",
+    "name": "Candid Ear Drops",
+    "generic": "Clotrimazole 1% + Lignocaine 2%",
+    "form": "drops",
+    "packSize": "bottle of 5 ml",
+    "mrp": 118.0,
+    "price": 103.8,
+    "rx": true,
+    "category": "Ear Care",
+    "aliases": [
+      "candid ear",
+      "ear pain drops",
+      "kaan dard"
+    ],
+    "nameNative": {
+      "te": "క్యాండిడ్ చెవి చుక్కలు",
+      "hi": "कैंडिड कान की बूँदें"
+    },
+    "usedFor": {
+      "en": "For ear infection. Only with a doctor's prescription.",
+      "te": "చెవి ఇన్ఫెక్షన్‌కు. డాక్టర్ ప్రిస్క్రిప్షన్‌తో మాత్రమే.",
+      "hi": "कान के इन्फ़ेक्शन के लिए। सिर्फ़ डॉक्टर के पर्चे पर।"
+    },
+    "packType": "drops",
+    "packAmount": "5 ml",
+    "say": [
+      "క్యాండిడ్",
+      "कैंडिड"
+    ],
+    "controlled": false
+  },
+  {
+    "id": "p016",
+    "name": "Telma 40 Tablet",
+    "generic": "Telmisartan 40mg",
+    "form": "tablet",
+    "packSize": "strip of 15 tablets",
+    "mrp": 258.0,
+    "price": 232.2,
+    "rx": true,
+    "category": "Blood Pressure",
+    "aliases": [
+      "telma",
+      "bp tablet",
+      "blood pressure tablet",
+      "bp ki goli"
+    ],
+    "nameNative": {
+      "te": "టెల్మా 40",
+      "hi": "टेल्मा 40"
+    },
+    "usedFor": {
+      "en": "This is your blood pressure tablet.",
+      "te": "ఇది మీ బీపీ (రక్తపోటు) మాత్ర.",
+      "hi": "यह आपकी बीपी (ब्लड प्रेशर) की गोली है।"
+    },
+    "pill": {
+      "shape": "oval",
+      "color": "#ffffff"
+    },
+    "packType": "strip",
+    "tabletsPerPack": 15,
+    "controlled": false,
+    "say": [
+      "టెల్మా",
+      "टेल्मा"
+    ]
+  },
+  {
+    "id": "p017",
+    "name": "Glycomet 1000 Tablet",
+    "generic": "Metformin 1000mg",
+    "form": "tablet",
+    "packSize": "strip of 20 tablets",
+    "mrp": 72.0,
+    "price": 61.2,
+    "rx": true,
+    "category": "Diabetes",
+    "aliases": [
+      "glycomet 1000",
+      "metformin 1000"
+    ],
+    "nameNative": {
+      "te": "గ్లైకోమెట్ 1000",
+      "hi": "ग्लाइकोमेट 1000"
+    },
+    "usedFor": {
+      "en": "This is your sugar (diabetes) tablet.",
+      "te": "ఇది మీ షుగర్ (మధుమేహం) మాత్ర.",
+      "hi": "यह आपकी शुगर (डायबिटीज़) की गोली है।"
+    },
+    "pill": {
+      "shape": "round",
+      "color": "#ffffff"
+    },
+    "packType": "strip",
+    "tabletsPerPack": 20,
+    "controlled": false,
+    "say": [
+      "గ్లైకోమెట్ 1000",
+      "ग्लाइकोमेट 1000"
+    ]
+  },
+  {
+    "id": "p018",
+    "name": "Thyronorm 50 mcg Tablet",
+    "generic": "Levothyroxine 50mcg",
+    "form": "tablet",
+    "packSize": "bottle of 120 tablets",
+    "mrp": 190.0,
+    "price": 171.0,
+    "rx": true,
+    "category": "Thyroid",
+    "aliases": [
+      "thyronorm",
+      "thyroid tablet",
+      "thyroxine"
+    ],
+    "nameNative": {
+      "te": "థైరోనార్మ్ 50",
+      "hi": "थायरोनॉर्म 50"
+    },
+    "usedFor": {
+      "en": "This is your thyroid tablet.",
+      "te": "ఇది మీ థైరాయిడ్ మాత్ర.",
+      "hi": "यह आपकी थायरॉइड की गोली है।"
+    },
+    "pill": {
+      "shape": "small-round",
+      "color": "#ffffff"
+    },
+    "packType": "bottle",
+    "tabletsPerPack": 120,
+    "controlled": false,
+    "say": [
+      "థైరోనార్మ్",
+      "थायरोनॉर्म"
+    ]
+  },
+  {
+    "id": "p019",
+    "name": "Zolfresh 10 Tablet",
+    "generic": "Zolpidem 10mg",
+    "form": "tablet",
+    "packSize": "strip of 10 tablets",
+    "mrp": 110.0,
+    "price": 99.0,
+    "rx": true,
+    "category": "Sleep",
+    "aliases": [
+      "zolfresh",
+      "sleeping tablet",
+      "neend ki goli"
+    ],
+    "nameNative": {
+      "te": "జోల్‌ఫ్రెష్ 10",
+      "hi": "ज़ोलफ्रेश 10"
+    },
+    "usedFor": {
+      "en": "This is a sleeping tablet.",
+      "te": "ఇది నిద్ర మాత్ర.",
+      "hi": "यह नींद की गोली है।"
+    },
+    "pill": {
+      "shape": "oblong",
+      "color": "#dbe9f7"
+    },
+    "packType": "strip",
+    "tabletsPerPack": 10,
+    "controlled": true,
+    "listed": false,
+    "say": [
+      "జోల్‌ఫ్రెష్",
+      "ज़ोलफ्रेश"
+    ]
+  },
+  {
+    "id": "p020",
+    "name": "Calpol 500 Tablet",
+    "generic": "Paracetamol 500mg",
+    "form": "tablet",
+    "packType": "strip",
+    "mrp": 16,
+    "price": 15,
+    "rx": false,
+    "controlled": false,
+    "category": "Fever",
+    "aliases": [
+      "calpol"
+    ],
+    "usedFor": {
+      "en": "For fever and pain."
+    },
+    "tabletsPerPack": 15,
+    "packSize": "strip of 15 tablets",
+    "pill": {
+      "shape": "round",
+      "color": "#ffffff"
+    }
+  },
+  {
+    "id": "p021",
+    "name": "Combiflam Tablet",
+    "generic": "Ibuprofen 400mg + Paracetamol 325mg",
+    "form": "tablet",
+    "packType": "strip",
+    "mrp": 48,
+    "price": 45,
+    "rx": false,
+    "controlled": false,
+    "category": "Body Pain",
+    "aliases": [
+      "combiflam"
+    ],
+    "usedFor": {
+      "en": "For pain, swelling and fever."
+    },
+    "tabletsPerPack": 20,
+    "packSize": "strip of 20 tablets",
+    "pill": {
+      "shape": "oblong",
+      "color": "#f4b6c2"
+    }
+  },
+  {
+    "id": "p022",
+    "name": "Saridon Tablet",
+    "generic": "Paracetamol + Propyphenazone + Caffeine",
+    "form": "tablet",
+    "packType": "strip",
+    "mrp": 45,
+    "price": 42,
+    "rx": false,
+    "controlled": false,
+    "category": "Body Pain",
+    "aliases": [
+      "saridon",
+      "headache tablet",
+      "sar dard ki goli"
+    ],
+    "usedFor": {
+      "en": "For headache."
+    },
+    "tabletsPerPack": 10,
+    "packSize": "strip of 10 tablets",
+    "pill": {
+      "shape": "round",
+      "color": "#ffffff"
+    }
+  },
+  {
+    "id": "p023",
+    "name": "Disprin Tablet",
+    "generic": "Aspirin 350mg",
+    "form": "tablet",
+    "packType": "strip",
+    "mrp": 13,
+    "price": 12,
+    "rx": false,
+    "controlled": false,
+    "category": "Body Pain",
+    "aliases": [
+      "disprin"
+    ],
+    "usedFor": {
+      "en": "For headache and pain. Dissolve in water first."
+    },
+    "tabletsPerPack": 10,
+    "packSize": "strip of 10 tablets",
+    "pill": {
+      "shape": "round",
+      "color": "#ffffff"
+    }
+  },
+  {
+    "id": "p024",
+    "name": "Zerodol-P Tablet",
+    "generic": "Aceclofenac 100mg + Paracetamol 325mg",
+    "form": "tablet",
+    "packType": "strip",
+    "mrp": 104,
+    "price": 98,
+    "rx": true,
+    "controlled": false,
+    "category": "Body Pain",
+    "aliases": [
+      "zerodol",
+      "zerodol p"
+    ],
+    "usedFor": {
+      "en": "For joint and muscle pain."
+    },
+    "tabletsPerPack": 10,
+    "packSize": "strip of 10 tablets",
+    "pill": {
+      "shape": "oblong",
+      "color": "#ffffff"
+    }
+  },
+  {
+    "id": "p025",
+    "name": "Calpol 250 Suspension",
+    "generic": "Paracetamol 250mg/5ml",
+    "form": "syrup",
+    "packType": "syrup",
+    "mrp": 51,
+    "price": 48,
+    "rx": false,
+    "controlled": false,
+    "category": "Child Care",
+    "aliases": [
+      "calpol syrup",
+      "calpol 250"
+    ],
+    "usedFor": {
+      "en": "For fever in children. Give only as the label says."
+    },
+    "packAmount": "60 ml",
+    "packSize": "syrup of 60 ml"
+  },
+  {
+    "id": "p026",
+    "name": "Iodex Balm",
+    "generic": "Methyl salicylate + Eucalyptus oil",
+    "form": "balm",
+    "packType": "jar",
+    "mrp": 127,
+    "price": 120,
+    "rx": false,
+    "controlled": false,
+    "category": "Body Pain",
+    "aliases": [
+      "iodex"
+    ],
+    "usedFor": {
+      "en": "For body and joint pain. Only for the skin."
+    },
+    "packAmount": "40 g",
+    "packSize": "jar of 40 g"
+  },
+  {
+    "id": "p027",
+    "name": "Omnigel",
+    "generic": "Diclofenac + Linseed oil + Menthol",
+    "form": "gel",
+    "packType": "tube",
+    "mrp": 122,
+    "price": 115,
+    "rx": false,
+    "controlled": false,
+    "category": "Body Pain",
+    "aliases": [
+      "omnigel"
+    ],
+    "usedFor": {
+      "en": "For back, knee and joint pain. Only for the skin."
+    },
+    "packAmount": "30 g",
+    "packSize": "tube of 30 g"
+  },
+  {
+    "id": "p028",
+    "name": "Volini Gel",
+    "generic": "Diclofenac + Menthol + Methyl salicylate",
+    "form": "gel",
+    "packType": "tube",
+    "mrp": 127,
+    "price": 120,
+    "rx": false,
+    "controlled": false,
+    "category": "Body Pain",
+    "aliases": [
+      "volini gel"
+    ],
+    "usedFor": {
+      "en": "For muscle and joint pain. Only for the skin."
+    },
+    "packAmount": "30 g",
+    "packSize": "tube of 30 g"
+  },
+  {
+    "id": "p029",
+    "name": "Vicks Action 500 Advanced Tablet",
+    "generic": "Paracetamol + Phenylephrine + Caffeine",
+    "form": "tablet",
+    "packType": "strip",
+    "mrp": 48,
+    "price": 45,
+    "rx": false,
+    "controlled": false,
+    "category": "Cold & Allergy",
+    "aliases": [
+      "vicks action",
+      "vicks action 500"
+    ],
+    "usedFor": {
+      "en": "For cold, headache and body pain."
+    },
+    "tabletsPerPack": 10,
+    "packSize": "strip of 10 tablets",
+    "pill": {
+      "shape": "round",
+      "color": "#f2a65a"
+    }
+  },
+  {
+    "id": "p030",
+    "name": "Sinarest Tablet",
+    "generic": "Paracetamol + Phenylephrine + Chlorpheniramine",
+    "form": "tablet",
+    "packType": "strip",
+    "mrp": 64,
+    "price": 60,
+    "rx": false,
+    "controlled": false,
+    "category": "Cold & Allergy",
+    "aliases": [
+      "sinarest"
+    ],
+    "usedFor": {
+      "en": "For cold, blocked nose and headache."
+    },
+    "tabletsPerPack": 10,
+    "packSize": "strip of 10 tablets",
+    "pill": {
+      "shape": "round",
+      "color": "#f7e08a"
+    }
+  },
+  {
+    "id": "p031",
+    "name": "Cheston Cold Tablet",
+    "generic": "Cetirizine + Paracetamol + Phenylephrine",
+    "form": "tablet",
+    "packType": "strip",
+    "mrp": 51,
+    "price": 48,
+    "rx": false,
+    "controlled": false,
+    "category": "Cold & Allergy",
+    "aliases": [
+      "cheston",
+      "cheston cold"
+    ],
+    "usedFor": {
+      "en": "For cold and runny nose."
+    },
+    "tabletsPerPack": 10,
+    "packSize": "strip of 10 tablets",
+    "pill": {
+      "shape": "oblong",
+      "color": "#ffffff"
+    }
+  },
+  {
+    "id": "p032",
+    "name": "Allegra 120mg Tablet",
+    "generic": "Fexofenadine 120mg",
+    "form": "tablet",
+    "packType": "strip",
+    "mrp": 233,
+    "price": 220,
+    "rx": true,
+    "controlled": false,
+    "category": "Cold & Allergy",
+    "aliases": [
+      "allegra",
+      "fexofenadine"
+    ],
+    "usedFor": {
+      "en": "For allergy, sneezing and itching."
+    },
+    "tabletsPerPack": 10,
+    "packSize": "strip of 10 tablets",
+    "pill": {
+      "shape": "oblong",
+      "color": "#f6c9a8"
+    }
+  },
+  {
+    "id": "p033",
+    "name": "Montair LC Tablet",
+    "generic": "Montelukast 10mg + Levocetirizine 5mg",
+    "form": "tablet",
+    "packType": "strip",
+    "mrp": 286,
+    "price": 270,
+    "rx": true,
+    "controlled": false,
+    "category": "Cold & Allergy",
+    "aliases": [
+      "montair",
+      "montair lc"
+    ],
+    "usedFor": {
+      "en": "For allergy and allergic cough."
+    },
+    "tabletsPerPack": 15,
+    "packSize": "strip of 15 tablets",
+    "pill": {
+      "shape": "oblong",
+      "color": "#ffffff"
+    }
+  },
+  {
+    "id": "p034",
+    "name": "Dabur Honitus Cough Syrup",
+    "generic": "Ayurvedic (Tulsi, Mulethi, Honey)",
+    "form": "syrup",
+    "packType": "syrup",
+    "mrp": 105,
+    "price": 99,
+    "rx": false,
+    "controlled": false,
+    "category": "Cold & Allergy",
+    "aliases": [
+      "honitus"
+    ],
+    "usedFor": {
+      "en": "Ayurvedic syrup for cough and sore throat."
+    },
+    "packAmount": "100 ml",
+    "packSize": "syrup of 100 ml"
+  },
+  {
+    "id": "p035",
+    "name": "Ascoril LS Syrup",
+    "generic": "Ambroxol + Levosalbutamol + Guaifenesin",
+    "form": "syrup",
+    "packType": "syrup",
+    "mrp": 125,
+    "price": 118,
+    "rx": true,
+    "controlled": false,
+    "category": "Cold & Allergy",
+    "aliases": [
+      "ascoril",
+      "ascoril ls"
+    ],
+    "usedFor": {
+      "en": "For cough with phlegm."
+    },
+    "packAmount": "100 ml",
+    "packSize": "syrup of 100 ml"
+  },
+  {
+    "id": "p036",
+    "name": "Strepsils Honey Lemon Lozenges",
+    "generic": "Amylmetacresol + Dichlorobenzyl alcohol",
+    "form": "lozenge",
+    "packType": "pack",
+    "mrp": 40,
+    "price": 38,
+    "rx": false,
+    "controlled": false,
+    "category": "Cold & Allergy",
+    "aliases": [
+      "strepsils"
+    ],
+    "usedFor": {
+      "en": "For sore throat. Suck slowly, do not swallow whole."
+    },
+    "packAmount": "8 lozenges",
+    "packSize": "pack of 8 lozenges"
+  },
+  {
+    "id": "p037",
+    "name": "Otrivin Adult Nasal Spray",
+    "generic": "Xylometazoline 0.1%",
+    "form": "spray",
+    "packType": "drops",
+    "mrp": 117,
+    "price": 110,
+    "rx": false,
+    "controlled": false,
+    "category": "Cold & Allergy",
+    "aliases": [
+      "otrivin",
+      "nasal spray"
+    ],
+    "usedFor": {
+      "en": "For blocked nose. Only in the nose, not more than 5 days."
+    },
+    "packAmount": "10 ml",
+    "packSize": "drops of 10 ml"
+  },
+  {
+    "id": "p038",
+    "name": "Koflet Lozenges",
+    "generic": "Ayurvedic (Himalaya)",
+    "form": "lozenge",
+    "packType": "pack",
+    "mrp": 32,
+    "price": 30,
+    "rx": false,
+    "controlled": false,
+    "category": "Cold & Allergy",
+    "aliases": [
+      "koflet"
+    ],
+    "usedFor": {
+      "en": "Ayurvedic lozenges for cough and throat."
+    },
+    "packAmount": "6 lozenges",
+    "packSize": "pack of 6 lozenges"
+  },
+  {
+    "id": "p039",
+    "name": "Grilinctus Cough Syrup",
+    "generic": "Dextromethorphan + Chlorpheniramine",
+    "form": "syrup",
+    "packType": "syrup",
+    "mrp": 132,
+    "price": 125,
+    "rx": true,
+    "controlled": false,
+    "category": "Cold & Allergy",
+    "aliases": [
+      "grilinctus"
+    ],
+    "usedFor": {
+      "en": "For dry cough."
+    },
+    "packAmount": "100 ml",
+    "packSize": "syrup of 100 ml"
+  },
+  {
+    "id": "p040",
+    "name": "Gelusil MPS Liquid",
+    "generic": "Aluminium + Magnesium hydroxide + Simethicone",
+    "form": "syrup",
+    "packType": "syrup",
+    "mrp": 132,
+    "price": 125,
+    "rx": false,
+    "controlled": false,
+    "category": "Acidity",
+    "aliases": [
+      "gelusil"
+    ],
+    "usedFor": {
+      "en": "For acidity, gas and heartburn."
+    },
+    "packAmount": "200 ml",
+    "packSize": "syrup of 200 ml"
+  },
+  {
+    "id": "p041",
+    "name": "Eno Fruit Salt Lemon",
+    "generic": "Sodium bicarbonate + Citric acid",
+    "form": "powder",
+    "packType": "sachet",
+    "mrp": 11,
+    "price": 10,
+    "rx": false,
+    "controlled": false,
+    "category": "Acidity",
+    "aliases": [
+      "eno"
+    ],
+    "usedFor": {
+      "en": "For acidity. Mix in a glass of water."
+    },
+    "packAmount": "5 g",
+    "packSize": "sachet of 5 g"
+  },
+  {
+    "id": "p042",
+    "name": "Omez 20 Capsule",
+    "generic": "Omeprazole 20mg",
+    "form": "capsule",
+    "packType": "strip",
+    "mrp": 64,
+    "price": 60,
+    "rx": true,
+    "controlled": false,
+    "category": "Acidity",
+    "aliases": [
+      "omez",
+      "omeprazole"
+    ],
+    "usedFor": {
+      "en": "For acidity and ulcers."
+    },
+    "tabletsPerPack": 15,
+    "packSize": "strip of 15 capsules",
+    "pill": {
+      "shape": "oblong",
+      "color": "#c94f6d"
+    }
+  },
+  {
+    "id": "p043",
+    "name": "Pantocid DSR Capsule",
+    "generic": "Pantoprazole 40mg + Domperidone 30mg",
+    "form": "capsule",
+    "packType": "strip",
+    "mrp": 244,
+    "price": 230,
+    "rx": true,
+    "controlled": false,
+    "category": "Acidity",
+    "aliases": [
+      "pantocid",
+      "pantocid dsr"
+    ],
+    "usedFor": {
+      "en": "For acidity, gas and a vomiting feeling."
+    },
+    "tabletsPerPack": 15,
+    "packSize": "strip of 15 capsules",
+    "pill": {
+      "shape": "oblong",
+      "color": "#e9c46a"
+    }
+  },
+  {
+    "id": "p044",
+    "name": "Cremaffin Plus Syrup",
+    "generic": "Liquid paraffin + Milk of magnesia + Sodium picosulfate",
+    "form": "syrup",
+    "packType": "syrup",
+    "mrp": 244,
+    "price": 230,
+    "rx": false,
+    "controlled": false,
+    "category": "Digestion",
+    "aliases": [
+      "cremaffin"
+    ],
+    "usedFor": {
+      "en": "For constipation. Take at bedtime."
+    },
+    "packAmount": "225 ml",
+    "packSize": "syrup of 225 ml"
+  },
+  {
+    "id": "p045",
+    "name": "Dulcoflex 5mg Tablet",
+    "generic": "Bisacodyl 5mg",
+    "form": "tablet",
+    "packType": "strip",
+    "mrp": 16,
+    "price": 15,
+    "rx": false,
+    "controlled": false,
+    "category": "Digestion",
+    "aliases": [
+      "dulcoflex",
+      "dulcolax"
+    ],
+    "usedFor": {
+      "en": "For constipation."
+    },
+    "tabletsPerPack": 10,
+    "packSize": "strip of 10 tablets",
+    "pill": {
+      "shape": "small-round",
+      "color": "#f7e08a"
+    }
+  },
+  {
+    "id": "p046",
+    "name": "Sat Isabgol",
+    "generic": "Psyllium husk",
+    "form": "powder",
+    "packType": "box",
+    "mrp": 148,
+    "price": 140,
+    "rx": false,
+    "controlled": false,
+    "category": "Digestion",
+    "aliases": [
+      "isabgol",
+      "sat isabgol"
+    ],
+    "usedFor": {
+      "en": "Fibre for constipation. Mix in water."
+    },
+    "packAmount": "100 g",
+    "packSize": "box of 100 g"
+  },
+  {
+    "id": "p047",
+    "name": "Pudin Hara Pearls",
+    "generic": "Pudina oil (Dabur)",
+    "form": "capsule",
+    "packType": "strip",
+    "mrp": 32,
+    "price": 30,
+    "rx": false,
+    "controlled": false,
+    "category": "Digestion",
+    "aliases": [
+      "pudin hara"
+    ],
+    "usedFor": {
+      "en": "For stomach ache and gas."
+    },
+    "tabletsPerPack": 10,
+    "packSize": "strip of 10 capsules",
+    "pill": {
+      "shape": "round",
+      "color": "#6fbf73"
+    }
+  },
+  {
+    "id": "p048",
+    "name": "Ondem 4 Tablet",
+    "generic": "Ondansetron 4mg",
+    "form": "tablet",
+    "packType": "strip",
+    "mrp": 58,
+    "price": 55,
+    "rx": true,
+    "controlled": false,
+    "category": "Digestion",
+    "aliases": [
+      "ondem",
+      "ondansetron"
+    ],
+    "usedFor": {
+      "en": "For vomiting and nausea."
+    },
+    "tabletsPerPack": 10,
+    "packSize": "strip of 10 tablets",
+    "pill": {
+      "shape": "round",
+      "color": "#ffffff"
+    }
+  },
+  {
+    "id": "p049",
+    "name": "Norflox-TZ Tablet",
+    "generic": "Norfloxacin 400mg + Tinidazole 600mg",
+    "form": "tablet",
+    "packType": "strip",
+    "mrp": 117,
+    "price": 110,
+    "rx": true,
+    "controlled": false,
+    "category": "Antibiotics",
+    "aliases": [
+      "norflox",
+      "norflox tz"
+    ],
+    "usedFor": {
+      "en": "For loose motions with infection. Only with a prescription."
+    },
+    "tabletsPerPack": 10,
+    "packSize": "strip of 10 tablets",
+    "pill": {
+      "shape": "oblong",
+      "color": "#f2a65a"
+    }
+  },
+  {
+    "id": "p050",
+    "name": "Sporlac Tablet",
+    "generic": "Lactic acid bacillus",
+    "form": "tablet",
+    "packType": "strip",
+    "mrp": 74,
+    "price": 70,
+    "rx": false,
+    "controlled": false,
+    "category": "Digestion",
+    "aliases": [
+      "sporlac",
+      "probiotic"
+    ],
+    "usedFor": {
+      "en": "Good bacteria for loose motions."
+    },
+    "tabletsPerPack": 12,
+    "packSize": "strip of 12 tablets",
+    "pill": {
+      "shape": "round",
+      "color": "#ffffff"
+    }
+  },
+  {
+    "id": "p051",
+    "name": "Digene Chewable Tablet Mint",
+    "generic": "Magnesium aluminium silicate + Simethicone",
+    "form": "tablet",
+    "packType": "strip",
+    "mrp": 32,
+    "price": 30,
+    "rx": false,
+    "controlled": false,
+    "category": "Acidity",
+    "aliases": [
+      "digene tablet"
+    ],
+    "usedFor": {
+      "en": "For acidity and gas. Chew the tablet."
+    },
+    "tabletsPerPack": 15,
+    "packSize": "strip of 15 tablets",
+    "pill": {
+      "shape": "round",
+      "color": "#9fd5ae"
+    }
+  },
+  {
+    "id": "p052",
+    "name": "Janumet 50/500 Tablet",
+    "generic": "Sitagliptin 50mg + Metformin 500mg",
+    "form": "tablet",
+    "packType": "strip",
+    "mrp": 583,
+    "price": 550,
+    "rx": true,
+    "controlled": false,
+    "category": "Diabetes",
+    "aliases": [
+      "janumet"
+    ],
+    "usedFor": {
+      "en": "For sugar (diabetes)."
+    },
+    "tabletsPerPack": 15,
+    "packSize": "strip of 15 tablets",
+    "pill": {
+      "shape": "oblong",
+      "color": "#e9a0b0"
+    }
+  },
+  {
+    "id": "p053",
+    "name": "Galvus Met 50/500 Tablet",
+    "generic": "Vildagliptin 50mg + Metformin 500mg",
+    "form": "tablet",
+    "packType": "strip",
+    "mrp": 403,
+    "price": 380,
+    "rx": true,
+    "controlled": false,
+    "category": "Diabetes",
+    "aliases": [
+      "galvus",
+      "galvus met"
+    ],
+    "usedFor": {
+      "en": "For sugar (diabetes)."
+    },
+    "tabletsPerPack": 15,
+    "packSize": "strip of 15 tablets",
+    "pill": {
+      "shape": "oval",
+      "color": "#f7e08a"
+    }
+  },
+  {
+    "id": "p054",
+    "name": "Amaryl 1mg Tablet",
+    "generic": "Glimepiride 1mg",
+    "form": "tablet",
+    "packType": "strip",
+    "mrp": 217,
+    "price": 205,
+    "rx": true,
+    "controlled": false,
+    "category": "Diabetes",
+    "aliases": [
+      "amaryl",
+      "glimepiride"
+    ],
+    "usedFor": {
+      "en": "For sugar (diabetes)."
+    },
+    "tabletsPerPack": 30,
+    "packSize": "strip of 30 tablets",
+    "pill": {
+      "shape": "oblong",
+      "color": "#f4b6c2"
+    }
+  },
+  {
+    "id": "p055",
+    "name": "Istamet 50/500 Tablet",
+    "generic": "Sitagliptin + Metformin",
+    "form": "tablet",
+    "packType": "strip",
+    "mrp": 276,
+    "price": 260,
+    "rx": true,
+    "controlled": false,
+    "category": "Diabetes",
+    "aliases": [
+      "istamet"
+    ],
+    "usedFor": {
+      "en": "For sugar (diabetes)."
+    },
+    "tabletsPerPack": 15,
+    "packSize": "strip of 15 tablets",
+    "pill": {
+      "shape": "oblong",
+      "color": "#d9534f"
+    }
+  },
+  {
+    "id": "p056",
+    "name": "Accu-Chek Active Test Strips",
+    "generic": "Glucose test strips",
+    "form": "device",
+    "packType": "box",
+    "mrp": 1071,
+    "price": 1010,
+    "rx": false,
+    "controlled": false,
+    "category": "Health Devices",
+    "aliases": [
+      "accu chek strips",
+      "sugar strips",
+      "test strips"
+    ],
+    "usedFor": {
+      "en": "Test strips for your sugar machine."
+    },
+    "packAmount": "50 strips",
+    "packSize": "box of 50 strips"
+  },
+  {
+    "id": "p057",
+    "name": "Huminsulin 30/70 Vial",
+    "generic": "Human insulin 30/70",
+    "form": "injection",
+    "packType": "drops",
+    "mrp": 186,
+    "price": 175,
+    "rx": true,
+    "controlled": false,
+    "category": "Diabetes",
+    "aliases": [
+      "huminsulin",
+      "insulin"
+    ],
+    "usedFor": {
+      "en": "Insulin for sugar. Keep in the fridge."
+    },
+    "packAmount": "10 ml",
+    "packSize": "drops of 10 ml"
+  },
+  {
+    "id": "p058",
+    "name": "Amlong 5 Tablet",
+    "generic": "Amlodipine 5mg",
+    "form": "tablet",
+    "packType": "strip",
+    "mrp": 61,
+    "price": 58,
+    "rx": true,
+    "controlled": false,
+    "category": "Blood Pressure",
+    "aliases": [
+      "amlong",
+      "amlodipine"
+    ],
+    "usedFor": {
+      "en": "For blood pressure.",
+      "te": "ఇది మీ బీపీ (రక్తపోటు) మాత్ర.",
+      "hi": "यह आपकी बीपी (ब्लड प्रेशर) की गोली है।"
+    },
+    "tabletsPerPack": 15,
+    "packSize": "strip of 15 tablets",
+    "pill": {
+      "shape": "round",
+      "color": "#ffffff"
+    },
+    "nameNative": {
+      "te": "ఆమ్లాంగ్ 5",
+      "hi": "एम्लॉन्ग 5"
+    }
+  },
+  {
+    "id": "p059",
+    "name": "Telma-H Tablet",
+    "generic": "Telmisartan 40mg + Hydrochlorothiazide 12.5mg",
+    "form": "tablet",
+    "packType": "strip",
+    "mrp": 270,
+    "price": 255,
+    "rx": true,
+    "controlled": false,
+    "category": "Blood Pressure",
+    "aliases": [
+      "telma h"
+    ],
+    "usedFor": {
+      "en": "For blood pressure."
+    },
+    "tabletsPerPack": 15,
+    "packSize": "strip of 15 tablets",
+    "pill": {
+      "shape": "oblong",
+      "color": "#ffffff"
+    }
+  },
+  {
+    "id": "p060",
+    "name": "Losar 50 Tablet",
+    "generic": "Losartan 50mg",
+    "form": "tablet",
+    "packType": "strip",
+    "mrp": 104,
+    "price": 98,
+    "rx": true,
+    "controlled": false,
+    "category": "Blood Pressure",
+    "aliases": [
+      "losar",
+      "losartan"
+    ],
+    "usedFor": {
+      "en": "For blood pressure."
+    },
+    "tabletsPerPack": 15,
+    "packSize": "strip of 15 tablets",
+    "pill": {
+      "shape": "round",
+      "color": "#ffffff"
+    }
+  },
+  {
+    "id": "p061",
+    "name": "Concor 5 Tablet",
+    "generic": "Bisoprolol 5mg",
+    "form": "tablet",
+    "packType": "strip",
+    "mrp": 159,
+    "price": 150,
+    "rx": true,
+    "controlled": false,
+    "category": "Heart & Cholesterol",
+    "aliases": [
+      "concor",
+      "bisoprolol"
+    ],
+    "usedFor": {
+      "en": "For blood pressure and the heart."
+    },
+    "tabletsPerPack": 10,
+    "packSize": "strip of 10 tablets",
+    "pill": {
+      "shape": "round",
+      "color": "#f7e08a"
+    }
+  },
+  {
+    "id": "p062",
+    "name": "Ecosprin 75 Tablet",
+    "generic": "Aspirin 75mg",
+    "form": "tablet",
+    "packType": "strip",
+    "mrp": 5,
+    "price": 5,
+    "rx": true,
+    "controlled": false,
+    "category": "Heart & Cholesterol",
+    "aliases": [
+      "ecosprin"
+    ],
+    "usedFor": {
+      "en": "Blood thinner for the heart. Only as your doctor said."
+    },
+    "tabletsPerPack": 14,
+    "packSize": "strip of 14 tablets",
+    "pill": {
+      "shape": "small-round",
+      "color": "#ffffff"
+    }
+  },
+  {
+    "id": "p063",
+    "name": "Atorva 10 Tablet",
+    "generic": "Atorvastatin 10mg",
+    "form": "tablet",
+    "packType": "strip",
+    "mrp": 111,
+    "price": 105,
+    "rx": true,
+    "controlled": false,
+    "category": "Heart & Cholesterol",
+    "aliases": [
+      "atorva",
+      "atorvastatin"
+    ],
+    "usedFor": {
+      "en": "For cholesterol."
+    },
+    "tabletsPerPack": 15,
+    "packSize": "strip of 15 tablets",
+    "pill": {
+      "shape": "oval",
+      "color": "#ffffff"
+    }
+  },
+  {
+    "id": "p064",
+    "name": "Rosuvas 10 Tablet",
+    "generic": "Rosuvastatin 10mg",
+    "form": "tablet",
+    "packType": "strip",
+    "mrp": 238,
+    "price": 225,
+    "rx": true,
+    "controlled": false,
+    "category": "Heart & Cholesterol",
+    "aliases": [
+      "rosuvas",
+      "rosuvastatin"
+    ],
+    "usedFor": {
+      "en": "For cholesterol."
+    },
+    "tabletsPerPack": 15,
+    "packSize": "strip of 15 tablets",
+    "pill": {
+      "shape": "round",
+      "color": "#f4b6c2"
+    }
+  },
+  {
+    "id": "p065",
+    "name": "Dytor 10 Tablet",
+    "generic": "Torsemide 10mg",
+    "form": "tablet",
+    "packType": "strip",
+    "mrp": 148,
+    "price": 140,
+    "rx": true,
+    "controlled": false,
+    "category": "Blood Pressure",
+    "aliases": [
+      "dytor",
+      "torsemide"
+    ],
+    "usedFor": {
+      "en": "Water tablet for swelling and blood pressure."
+    },
+    "tabletsPerPack": 15,
+    "packSize": "strip of 15 tablets",
+    "pill": {
+      "shape": "round",
+      "color": "#ffffff"
+    }
+  },
+  {
+    "id": "p066",
+    "name": "Clopilet 75 Tablet",
+    "generic": "Clopidogrel 75mg",
+    "form": "tablet",
+    "packType": "strip",
+    "mrp": 95,
+    "price": 90,
+    "rx": true,
+    "controlled": false,
+    "category": "Heart & Cholesterol",
+    "aliases": [
+      "clopilet",
+      "clopidogrel"
+    ],
+    "usedFor": {
+      "en": "Blood thinner for the heart. Only as your doctor said."
+    },
+    "tabletsPerPack": 15,
+    "packSize": "strip of 15 tablets",
+    "pill": {
+      "shape": "round",
+      "color": "#f4b6c2"
+    }
+  },
+  {
+    "id": "p067",
+    "name": "Thyronorm 25 mcg Tablet",
+    "generic": "Thyroxine 25mcg",
+    "form": "tablet",
+    "packType": "bottle",
+    "mrp": 148,
+    "price": 140,
+    "rx": true,
+    "controlled": false,
+    "category": "Thyroid",
+    "aliases": [
+      "thyronorm 25"
+    ],
+    "usedFor": {
+      "en": "For thyroid."
+    },
+    "tabletsPerPack": 120,
+    "packSize": "bottle of 120 tablets",
+    "pill": {
+      "shape": "small-round",
+      "color": "#ffffff"
+    }
+  },
+  {
+    "id": "p068",
+    "name": "Eltroxin 50 mcg Tablet",
+    "generic": "Thyroxine 50mcg",
+    "form": "tablet",
+    "packType": "bottle",
+    "mrp": 170,
+    "price": 160,
+    "rx": true,
+    "controlled": false,
+    "category": "Thyroid",
+    "aliases": [
+      "eltroxin"
+    ],
+    "usedFor": {
+      "en": "For thyroid."
+    },
+    "tabletsPerPack": 120,
+    "packSize": "bottle of 120 tablets",
+    "pill": {
+      "shape": "small-round",
+      "color": "#ffffff"
+    }
+  },
+  {
+    "id": "p069",
+    "name": "Neo-Mercazole 5 Tablet",
+    "generic": "Carbimazole 5mg",
+    "form": "tablet",
+    "packType": "strip",
+    "mrp": 101,
+    "price": 95,
+    "rx": true,
+    "controlled": false,
+    "category": "Thyroid",
+    "aliases": [
+      "neomercazole",
+      "neo mercazole",
+      "carbimazole"
+    ],
+    "usedFor": {
+      "en": "For an overactive thyroid."
+    },
+    "tabletsPerPack": 30,
+    "packSize": "strip of 30 tablets",
+    "pill": {
+      "shape": "small-round",
+      "color": "#f4b6c2"
+    }
+  },
+  {
+    "id": "p070",
+    "name": "Becosules Capsule",
+    "generic": "Vitamin B-complex + Vitamin C",
+    "form": "capsule",
+    "packType": "strip",
+    "mrp": 48,
+    "price": 45,
+    "rx": false,
+    "controlled": false,
+    "category": "Vitamins",
+    "aliases": [
+      "becosules",
+      "b complex"
+    ],
+    "usedFor": {
+      "en": "Vitamins for weakness and mouth ulcers."
+    },
+    "tabletsPerPack": 20,
+    "packSize": "strip of 20 capsules",
+    "pill": {
+      "shape": "oblong",
+      "color": "#d9534f"
+    }
+  },
+  {
+    "id": "p071",
+    "name": "Zincovit Tablet",
+    "generic": "Multivitamin + Zinc",
+    "form": "tablet",
+    "packType": "strip",
+    "mrp": 117,
+    "price": 110,
+    "rx": false,
+    "controlled": false,
+    "category": "Vitamins",
+    "aliases": [
+      "zincovit"
+    ],
+    "usedFor": {
+      "en": "Multivitamin with zinc for energy."
+    },
+    "tabletsPerPack": 15,
+    "packSize": "strip of 15 tablets",
+    "pill": {
+      "shape": "oblong",
+      "color": "#f2a65a"
+    }
+  },
+  {
+    "id": "p072",
+    "name": "Revital H Capsule",
+    "generic": "Multivitamin + Ginseng",
+    "form": "capsule",
+    "packType": "bottle",
+    "mrp": 350,
+    "price": 330,
+    "rx": false,
+    "controlled": false,
+    "category": "Vitamins",
+    "aliases": [
+      "revital",
+      "revital h"
+    ],
+    "usedFor": {
+      "en": "Multivitamin with ginseng for energy."
+    },
+    "tabletsPerPack": 30,
+    "packSize": "bottle of 30 capsules",
+    "pill": {
+      "shape": "oblong",
+      "color": "#d9534f"
+    }
+  },
+  {
+    "id": "p073",
+    "name": "Supradyn Daily Tablet",
+    "generic": "Multivitamin + Minerals",
+    "form": "tablet",
+    "packType": "strip",
+    "mrp": 64,
+    "price": 60,
+    "rx": false,
+    "controlled": false,
+    "category": "Vitamins",
+    "aliases": [
+      "supradyn"
+    ],
+    "usedFor": {
+      "en": "Daily multivitamin."
+    },
+    "tabletsPerPack": 15,
+    "packSize": "strip of 15 tablets",
+    "pill": {
+      "shape": "oblong",
+      "color": "#f2a65a"
+    }
+  },
+  {
+    "id": "p074",
+    "name": "Neurobion Forte Tablet",
+    "generic": "Vitamin B1 + B6 + B12",
+    "form": "tablet",
+    "packType": "strip",
+    "mrp": 42,
+    "price": 40,
+    "rx": false,
+    "controlled": false,
+    "category": "Vitamins",
+    "aliases": [
+      "neurobion"
+    ],
+    "usedFor": {
+      "en": "Vitamin B for nerves and tingling."
+    },
+    "tabletsPerPack": 30,
+    "packSize": "strip of 30 tablets",
+    "pill": {
+      "shape": "round",
+      "color": "#f4b6c2"
+    }
+  },
+  {
+    "id": "p075",
+    "name": "Evion 400 Capsule",
+    "generic": "Vitamin E 400mg",
+    "form": "capsule",
+    "packType": "strip",
+    "mrp": 37,
+    "price": 35,
+    "rx": false,
+    "controlled": false,
+    "category": "Vitamins",
+    "aliases": [
+      "evion",
+      "vitamin e"
+    ],
+    "usedFor": {
+      "en": "Vitamin E."
+    },
+    "tabletsPerPack": 10,
+    "packSize": "strip of 10 capsules",
+    "pill": {
+      "shape": "oval",
+      "color": "#e9c46a"
+    }
+  },
+  {
+    "id": "p076",
+    "name": "Uprise-D3 60K Capsule",
+    "generic": "Cholecalciferol 60,000 IU",
+    "form": "capsule",
+    "packType": "strip",
+    "mrp": 127,
+    "price": 120,
+    "rx": true,
+    "controlled": false,
+    "category": "Vitamins",
+    "aliases": [
+      "uprise",
+      "vitamin d3",
+      "d3 60k"
+    ],
+    "usedFor": {
+      "en": "Vitamin D3, once a week as your doctor said."
+    },
+    "tabletsPerPack": 4,
+    "packSize": "strip of 4 capsules",
+    "pill": {
+      "shape": "oval",
+      "color": "#f2a65a"
+    }
+  },
+  {
+    "id": "p077",
+    "name": "Calcimax Forte Plus Tablet",
+    "generic": "Calcium + Vitamin D3 + Minerals",
+    "form": "tablet",
+    "packType": "strip",
+    "mrp": 212,
+    "price": 200,
+    "rx": false,
+    "controlled": false,
+    "category": "Vitamins",
+    "aliases": [
+      "calcimax"
+    ],
+    "usedFor": {
+      "en": "Calcium and vitamin D for strong bones."
+    },
+    "tabletsPerPack": 15,
+    "packSize": "strip of 15 tablets",
+    "pill": {
+      "shape": "oblong",
+      "color": "#ffffff"
+    }
+  },
+  {
+    "id": "p078",
+    "name": "Dabur Chyawanprash",
+    "generic": "Ayurvedic (Amla + herbs)",
+    "form": "paste",
+    "packType": "jar",
+    "mrp": 435,
+    "price": 410,
+    "rx": false,
+    "controlled": false,
+    "category": "Ayurveda & Tonics",
+    "aliases": [
+      "chyawanprash",
+      "chyavanprash"
+    ],
+    "usedFor": {
+      "en": "Ayurvedic tonic for strength and immunity."
+    },
+    "packAmount": "1 kg",
+    "packSize": "jar of 1 kg"
+  },
+  {
+    "id": "p079",
+    "name": "Himalaya Liv.52 Syrup",
+    "generic": "Ayurvedic liver tonic",
+    "form": "syrup",
+    "packType": "syrup",
+    "mrp": 175,
+    "price": 165,
+    "rx": false,
+    "controlled": false,
+    "category": "Ayurveda & Tonics",
+    "aliases": [
+      "liv 52",
+      "liv52"
+    ],
+    "usedFor": {
+      "en": "Ayurvedic liver tonic."
+    },
+    "packAmount": "200 ml",
+    "packSize": "syrup of 200 ml"
+  },
+  {
+    "id": "p080",
+    "name": "Himalaya Ashvagandha Tablet",
+    "generic": "Ashwagandha",
+    "form": "tablet",
+    "packType": "bottle",
+    "mrp": 223,
+    "price": 210,
+    "rx": false,
+    "controlled": false,
+    "category": "Ayurveda & Tonics",
+    "aliases": [
+      "ashwagandha",
+      "ashvagandha"
+    ],
+    "usedFor": {
+      "en": "Ayurvedic tablet for stress and strength."
+    },
+    "tabletsPerPack": 60,
+    "packSize": "bottle of 60 tablets",
+    "pill": {
+      "shape": "round",
+      "color": "#8b5a2b"
+    }
+  },
+  {
+    "id": "p081",
+    "name": "Himalaya Cystone Tablet",
+    "generic": "Ayurvedic",
+    "form": "tablet",
+    "packType": "bottle",
+    "mrp": 201,
+    "price": 190,
+    "rx": false,
+    "controlled": false,
+    "category": "Ayurveda & Tonics",
+    "aliases": [
+      "cystone"
+    ],
+    "usedFor": {
+      "en": "Ayurvedic tablet for kidney stones and burning urine."
+    },
+    "tabletsPerPack": 60,
+    "packSize": "bottle of 60 tablets",
+    "pill": {
+      "shape": "round",
+      "color": "#8b5a2b"
+    }
+  },
+  {
+    "id": "p082",
+    "name": "Ensure Powder Vanilla",
+    "generic": "Adult nutrition powder",
+    "form": "powder",
+    "packType": "box",
+    "mrp": 763,
+    "price": 720,
+    "rx": false,
+    "controlled": false,
+    "category": "Vitamins",
+    "aliases": [
+      "ensure"
+    ],
+    "usedFor": {
+      "en": "Nutrition drink for adults. Mix in water or milk."
+    },
+    "packAmount": "400 g",
+    "packSize": "box of 400 g"
+  },
+  {
+    "id": "p083",
+    "name": "Protinex Original",
+    "generic": "Protein powder",
+    "form": "powder",
+    "packType": "jar",
+    "mrp": 551,
+    "price": 520,
+    "rx": false,
+    "controlled": false,
+    "category": "Vitamins",
+    "aliases": [
+      "protinex"
+    ],
+    "usedFor": {
+      "en": "Protein powder for strength."
+    },
+    "packAmount": "250 g",
+    "packSize": "jar of 250 g"
+  },
+  {
+    "id": "p084",
+    "name": "Dexorange Syrup",
+    "generic": "Iron + Vitamin B12 + Folic acid",
+    "form": "syrup",
+    "packType": "syrup",
+    "mrp": 159,
+    "price": 150,
+    "rx": false,
+    "controlled": false,
+    "category": "Vitamins",
+    "aliases": [
+      "dexorange",
+      "iron tonic"
+    ],
+    "usedFor": {
+      "en": "Iron tonic for weakness and low blood."
+    },
+    "packAmount": "200 ml",
+    "packSize": "syrup of 200 ml"
+  },
+  {
+    "id": "p085",
+    "name": "Livogen Tablet",
+    "generic": "Iron + Folic acid",
+    "form": "tablet",
+    "packType": "strip",
+    "mrp": 58,
+    "price": 55,
+    "rx": false,
+    "controlled": false,
+    "category": "Vitamins",
+    "aliases": [
+      "livogen"
+    ],
+    "usedFor": {
+      "en": "Iron and folic acid for low blood (anaemia)."
+    },
+    "tabletsPerPack": 15,
+    "packSize": "strip of 15 tablets",
+    "pill": {
+      "shape": "round",
+      "color": "#d9534f"
+    }
+  },
+  {
+    "id": "p086",
+    "name": "Glucon-D Orange",
+    "generic": "Glucose + Vitamin C",
+    "form": "powder",
+    "packType": "box",
+    "mrp": 180,
+    "price": 170,
+    "rx": false,
+    "controlled": false,
+    "category": "Hydration",
+    "aliases": [
+      "glucon d",
+      "glucose"
+    ],
+    "usedFor": {
+      "en": "Glucose drink for quick energy."
+    },
+    "packAmount": "450 g",
+    "packSize": "box of 450 g"
+  },
+  {
+    "id": "p087",
+    "name": "ORS-L Ready to Drink",
+    "generic": "Oral rehydration salts",
+    "form": "liquid",
+    "packType": "syrup",
+    "mrp": 32,
+    "price": 30,
+    "rx": false,
+    "controlled": false,
+    "category": "Hydration",
+    "aliases": [
+      "ors l",
+      "ors liquid"
+    ],
+    "usedFor": {
+      "en": "Ready-to-drink ORS for loose motions or heat."
+    },
+    "packAmount": "200 ml",
+    "packSize": "syrup of 200 ml"
+  },
+  {
+    "id": "p088",
+    "name": "Dabur Honey",
+    "generic": "Pure honey",
+    "form": "liquid",
+    "packType": "jar",
+    "mrp": 244,
+    "price": 230,
+    "rx": false,
+    "controlled": false,
+    "category": "Ayurveda & Tonics",
+    "aliases": [
+      "honey",
+      "shahad"
+    ],
+    "usedFor": {
+      "en": "Pure honey."
+    },
+    "packAmount": "500 g",
+    "packSize": "jar of 500 g"
+  },
+  {
+    "id": "p089",
+    "name": "Himalaya Septilin Syrup",
+    "generic": "Ayurvedic",
+    "form": "syrup",
+    "packType": "syrup",
+    "mrp": 148,
+    "price": 140,
+    "rx": false,
+    "controlled": false,
+    "category": "Ayurveda & Tonics",
+    "aliases": [
+      "septilin"
+    ],
+    "usedFor": {
+      "en": "Ayurvedic syrup for immunity and cough."
+    },
+    "packAmount": "200 ml",
+    "packSize": "syrup of 200 ml"
+  },
+  {
+    "id": "p090",
+    "name": "Betnovate-N Cream",
+    "generic": "Betamethasone + Neomycin",
+    "form": "cream",
+    "packType": "tube",
+    "mrp": 42,
+    "price": 40,
+    "rx": true,
+    "controlled": false,
+    "category": "Skin Care",
+    "aliases": [
+      "betnovate",
+      "betnovate n"
+    ],
+    "usedFor": {
+      "en": "For skin rash and itching. Only on the skin, only as your doctor said."
+    },
+    "packAmount": "20 g",
+    "packSize": "tube of 20 g"
+  },
+  {
+    "id": "p091",
+    "name": "Candid Cream",
+    "generic": "Clotrimazole 1%",
+    "form": "cream",
+    "packType": "tube",
+    "mrp": 117,
+    "price": 110,
+    "rx": false,
+    "controlled": false,
+    "category": "Skin Care",
+    "aliases": [
+      "candid cream",
+      "clotrimazole"
+    ],
+    "usedFor": {
+      "en": "For fungal skin infection and itching. Only on the skin."
+    },
+    "packAmount": "20 g",
+    "packSize": "tube of 20 g"
+  },
+  {
+    "id": "p092",
+    "name": "Soframycin Skin Cream",
+    "generic": "Framycetin 1%",
+    "form": "cream",
+    "packType": "tube",
+    "mrp": 80,
+    "price": 75,
+    "rx": false,
+    "controlled": false,
+    "category": "First Aid",
+    "aliases": [
+      "soframycin"
+    ],
+    "usedFor": {
+      "en": "For small cuts and burns. Only on the skin."
+    },
+    "packAmount": "30 g",
+    "packSize": "tube of 30 g"
+  },
+  {
+    "id": "p093",
+    "name": "Boroline Cream",
+    "generic": "Boric acid + Zinc oxide",
+    "form": "cream",
+    "packType": "tube",
+    "mrp": 42,
+    "price": 40,
+    "rx": false,
+    "controlled": false,
+    "category": "Skin Care",
+    "aliases": [
+      "boroline"
+    ],
+    "usedFor": {
+      "en": "For dry and cracked skin."
+    },
+    "packAmount": "20 g",
+    "packSize": "tube of 20 g"
+  },
+  {
+    "id": "p094",
+    "name": "Itch Guard Cream",
+    "generic": "Miconazole + Zinc oxide",
+    "form": "cream",
+    "packType": "tube",
+    "mrp": 90,
+    "price": 85,
+    "rx": false,
+    "controlled": false,
+    "category": "Skin Care",
+    "aliases": [
+      "itch guard"
+    ],
+    "usedFor": {
+      "en": "For itching from fungal infection. Only on the skin."
+    },
+    "packAmount": "20 g",
+    "packSize": "tube of 20 g"
+  },
+  {
+    "id": "p095",
+    "name": "Burnol Cream",
+    "generic": "Aminacrine + Cetrimide",
+    "form": "cream",
+    "packType": "tube",
+    "mrp": 85,
+    "price": 80,
+    "rx": false,
+    "controlled": false,
+    "category": "First Aid",
+    "aliases": [
+      "burnol"
+    ],
+    "usedFor": {
+      "en": "For small burns. Only on the skin."
+    },
+    "packAmount": "20 g",
+    "packSize": "tube of 20 g"
+  },
+  {
+    "id": "p096",
+    "name": "Lacto Calamine Lotion",
+    "generic": "Calamine + Kaolin",
+    "form": "lotion",
+    "packType": "lotion",
+    "mrp": 170,
+    "price": 160,
+    "rx": false,
+    "controlled": false,
+    "category": "Skin Care",
+    "aliases": [
+      "lacto calamine",
+      "calamine"
+    ],
+    "usedFor": {
+      "en": "For oily skin and rashes. Only on the skin."
+    },
+    "packAmount": "120 ml",
+    "packSize": "lotion of 120 ml"
+  },
+  {
+    "id": "p097",
+    "name": "Refresh Tears Eye Drops",
+    "generic": "Carboxymethylcellulose 0.5%",
+    "form": "drops",
+    "packType": "drops",
+    "mrp": 175,
+    "price": 165,
+    "rx": false,
+    "controlled": false,
+    "category": "Eye Care",
+    "aliases": [
+      "refresh tears",
+      "eye drops"
+    ],
+    "usedFor": {
+      "en": "For dry, tired eyes. Only in the eyes."
+    },
+    "packAmount": "10 ml",
+    "packSize": "drops of 10 ml"
+  },
+  {
+    "id": "p098",
+    "name": "Ciplox Eye Drops",
+    "generic": "Ciprofloxacin 0.3%",
+    "form": "drops",
+    "packType": "drops",
+    "mrp": 23,
+    "price": 22,
+    "rx": true,
+    "controlled": false,
+    "category": "Eye Care",
+    "aliases": [
+      "ciplox eye"
+    ],
+    "usedFor": {
+      "en": "For eye infection. Only with a prescription."
+    },
+    "packAmount": "5 ml",
+    "packSize": "drops of 5 ml"
+  },
+  {
+    "id": "p099",
+    "name": "Itone Eye Drops",
+    "generic": "Ayurvedic",
+    "form": "drops",
+    "packType": "drops",
+    "mrp": 101,
+    "price": 95,
+    "rx": false,
+    "controlled": false,
+    "category": "Eye Care",
+    "aliases": [
+      "itone"
+    ],
+    "usedFor": {
+      "en": "Ayurvedic drops for tired, red eyes."
+    },
+    "packAmount": "10 ml",
+    "packSize": "drops of 10 ml"
+  },
+  {
+    "id": "p100",
+    "name": "Augmentin 625 Duo Tablet",
+    "generic": "Amoxicillin 500mg + Clavulanic acid 125mg",
+    "form": "tablet",
+    "packType": "strip",
+    "mrp": 233,
+    "price": 220,
+    "rx": true,
+    "controlled": false,
+    "category": "Antibiotics",
+    "aliases": [
+      "augmentin"
+    ],
+    "usedFor": {
+      "en": "An antibiotic. Only with a doctor's prescription."
+    },
+    "tabletsPerPack": 10,
+    "packSize": "strip of 10 tablets",
+    "pill": {
+      "shape": "oblong",
+      "color": "#ffffff"
+    }
+  },
+  {
+    "id": "p101",
+    "name": "Ciplox 500 Tablet",
+    "generic": "Ciprofloxacin 500mg",
+    "form": "tablet",
+    "packType": "strip",
+    "mrp": 32,
+    "price": 30,
+    "rx": true,
+    "controlled": false,
+    "category": "Antibiotics",
+    "aliases": [
+      "ciplox 500",
+      "ciprofloxacin"
+    ],
+    "usedFor": {
+      "en": "An antibiotic. Only with a doctor's prescription."
+    },
+    "tabletsPerPack": 10,
+    "packSize": "strip of 10 tablets",
+    "pill": {
+      "shape": "round",
+      "color": "#ffffff"
+    }
+  },
+  {
+    "id": "p102",
+    "name": "Taxim-O 200 Tablet",
+    "generic": "Cefixime 200mg",
+    "form": "tablet",
+    "packType": "strip",
+    "mrp": 117,
+    "price": 110,
+    "rx": true,
+    "controlled": false,
+    "category": "Antibiotics",
+    "aliases": [
+      "taxim",
+      "taxim o",
+      "cefixime"
+    ],
+    "usedFor": {
+      "en": "An antibiotic. Only with a doctor's prescription."
+    },
+    "tabletsPerPack": 10,
+    "packSize": "strip of 10 tablets",
+    "pill": {
+      "shape": "oblong",
+      "color": "#ffffff"
+    }
+  },
+  {
+    "id": "p103",
+    "name": "Metrogyl 400 Tablet",
+    "generic": "Metronidazole 400mg",
+    "form": "tablet",
+    "packType": "strip",
+    "mrp": 26,
+    "price": 25,
+    "rx": true,
+    "controlled": false,
+    "category": "Antibiotics",
+    "aliases": [
+      "metrogyl",
+      "metronidazole"
+    ],
+    "usedFor": {
+      "en": "For stomach infection and loose motions. Only with a prescription."
+    },
+    "tabletsPerPack": 15,
+    "packSize": "strip of 15 tablets",
+    "pill": {
+      "shape": "round",
+      "color": "#ffffff"
+    }
+  },
+  {
+    "id": "p104",
+    "name": "Forcan 150 Tablet",
+    "generic": "Fluconazole 150mg",
+    "form": "tablet",
+    "packType": "strip",
+    "mrp": 26,
+    "price": 25,
+    "rx": true,
+    "controlled": false,
+    "category": "Antibiotics",
+    "aliases": [
+      "forcan",
+      "fluconazole"
+    ],
+    "usedFor": {
+      "en": "For fungal infection. Only with a prescription."
+    },
+    "tabletsPerPack": 1,
+    "packSize": "strip of 1 tablets",
+    "pill": {
+      "shape": "round",
+      "color": "#f4b6c2"
+    }
+  },
+  {
+    "id": "p105",
+    "name": "Doxy-1 L-DR Capsule",
+    "generic": "Doxycycline + Lactic acid bacillus",
+    "form": "capsule",
+    "packType": "strip",
+    "mrp": 117,
+    "price": 110,
+    "rx": true,
+    "controlled": false,
+    "category": "Antibiotics",
+    "aliases": [
+      "doxy",
+      "doxy 1"
+    ],
+    "usedFor": {
+      "en": "An antibiotic. Only with a doctor's prescription."
+    },
+    "tabletsPerPack": 10,
+    "packSize": "strip of 10 capsules",
+    "pill": {
+      "shape": "oblong",
+      "color": "#9fb3ae"
+    }
+  },
+  {
+    "id": "p106",
+    "name": "Meftal-Spas Tablet",
+    "generic": "Mefenamic acid + Dicyclomine",
+    "form": "tablet",
+    "packType": "strip",
+    "mrp": 48,
+    "price": 45,
+    "rx": true,
+    "controlled": false,
+    "category": "Women's Health",
+    "aliases": [
+      "meftal",
+      "meftal spas"
+    ],
+    "usedFor": {
+      "en": "For period pain and stomach cramps."
+    },
+    "tabletsPerPack": 10,
+    "packSize": "strip of 10 tablets",
+    "pill": {
+      "shape": "round",
+      "color": "#f4b6c2"
+    }
+  },
+  {
+    "id": "p107",
+    "name": "Folvite 5mg Tablet",
+    "generic": "Folic acid 5mg",
+    "form": "tablet",
+    "packType": "strip",
+    "mrp": 42,
+    "price": 40,
+    "rx": true,
+    "controlled": false,
+    "category": "Women's Health",
+    "aliases": [
+      "folvite",
+      "folic acid"
+    ],
+    "usedFor": {
+      "en": "Folic acid, often given in pregnancy."
+    },
+    "tabletsPerPack": 15,
+    "packSize": "strip of 15 tablets",
+    "pill": {
+      "shape": "small-round",
+      "color": "#f7e08a"
+    }
+  },
+  {
+    "id": "p108",
+    "name": "Himalaya Evecare Syrup",
+    "generic": "Ayurvedic",
+    "form": "syrup",
+    "packType": "syrup",
+    "mrp": 148,
+    "price": 140,
+    "rx": false,
+    "controlled": false,
+    "category": "Women's Health",
+    "aliases": [
+      "evecare"
+    ],
+    "usedFor": {
+      "en": "Ayurvedic syrup for regular periods."
+    },
+    "packAmount": "200 ml",
+    "packSize": "syrup of 200 ml"
+  },
+  {
+    "id": "p109",
+    "name": "Prega News Pregnancy Test",
+    "generic": "Pregnancy test kit",
+    "form": "device",
+    "packType": "box",
+    "mrp": 58,
+    "price": 55,
+    "rx": false,
+    "controlled": false,
+    "category": "Women's Health",
+    "aliases": [
+      "prega news",
+      "pregnancy test"
+    ],
+    "usedFor": {
+      "en": "Home pregnancy test."
+    },
+    "packAmount": "1 test",
+    "packSize": "box of 1 test"
+  },
+  {
+    "id": "p110",
+    "name": "Whisper Ultra Sanitary Pads",
+    "generic": "Sanitary pads",
+    "form": "pad",
+    "packType": "pack",
+    "mrp": 105,
+    "price": 99,
+    "rx": false,
+    "controlled": false,
+    "category": "Women's Health",
+    "aliases": [
+      "whisper",
+      "pads"
+    ],
+    "usedFor": {
+      "en": "Sanitary pads."
+    },
+    "packAmount": "7 pads",
+    "packSize": "pack of 7 pads"
+  },
+  {
+    "id": "p111",
+    "name": "Calpol Infant Drops",
+    "generic": "Paracetamol 100mg/ml",
+    "form": "drops",
+    "packType": "drops",
+    "mrp": 53,
+    "price": 50,
+    "rx": false,
+    "controlled": false,
+    "category": "Child Care",
+    "aliases": [
+      "calpol drops"
+    ],
+    "usedFor": {
+      "en": "For fever in babies. Give only as the label says."
+    },
+    "packAmount": "15 ml",
+    "packSize": "drops of 15 ml"
+  },
+  {
+    "id": "p112",
+    "name": "Colicaid Drops",
+    "generic": "Simethicone + Dill oil",
+    "form": "drops",
+    "packType": "drops",
+    "mrp": 143,
+    "price": 135,
+    "rx": false,
+    "controlled": false,
+    "category": "Child Care",
+    "aliases": [
+      "colicaid"
+    ],
+    "usedFor": {
+      "en": "For gas and colic in babies."
+    },
+    "packAmount": "15 ml",
+    "packSize": "drops of 15 ml"
+  },
+  {
+    "id": "p113",
+    "name": "Himalaya Diaper Rash Cream",
+    "generic": "Ayurvedic",
+    "form": "cream",
+    "packType": "tube",
+    "mrp": 127,
+    "price": 120,
+    "rx": false,
+    "controlled": false,
+    "category": "Child Care",
+    "aliases": [
+      "diaper rash cream",
+      "nappy cream"
+    ],
+    "usedFor": {
+      "en": "For nappy rash. Only on the skin."
+    },
+    "packAmount": "20 g",
+    "packSize": "tube of 20 g"
+  },
+  {
+    "id": "p114",
+    "name": "Dettol Antiseptic Liquid",
+    "generic": "Chloroxylenol 4.8%",
+    "form": "liquid",
+    "packType": "lotion",
+    "mrp": 74,
+    "price": 70,
+    "rx": false,
+    "controlled": false,
+    "category": "First Aid",
+    "aliases": [
+      "dettol"
+    ],
+    "usedFor": {
+      "en": "For cleaning cuts and wounds. Mix with water. Do not drink."
+    },
+    "packAmount": "125 ml",
+    "packSize": "lotion of 125 ml"
+  },
+  {
+    "id": "p115",
+    "name": "Band-Aid Washproof Plasters",
+    "generic": "Adhesive plasters",
+    "form": "plaster",
+    "packType": "pack",
+    "mrp": 48,
+    "price": 45,
+    "rx": false,
+    "controlled": false,
+    "category": "First Aid",
+    "aliases": [
+      "band aid",
+      "bandaid",
+      "plaster"
+    ],
+    "usedFor": {
+      "en": "Plasters for small cuts."
+    },
+    "packAmount": "20 plasters",
+    "packSize": "pack of 20 plasters"
+  },
+  {
+    "id": "p116",
+    "name": "Betadine 5% Ointment",
+    "generic": "Povidone-iodine 5%",
+    "form": "ointment",
+    "packType": "tube",
+    "mrp": 127,
+    "price": 120,
+    "rx": false,
+    "controlled": false,
+    "category": "First Aid",
+    "aliases": [
+      "betadine"
+    ],
+    "usedFor": {
+      "en": "For cuts and wounds. Only on the skin."
+    },
+    "packAmount": "20 g",
+    "packSize": "tube of 20 g"
+  },
+  {
+    "id": "p117",
+    "name": "Savlon Antiseptic Liquid",
+    "generic": "Chlorhexidine + Cetrimide",
+    "form": "liquid",
+    "packType": "lotion",
+    "mrp": 64,
+    "price": 60,
+    "rx": false,
+    "controlled": false,
+    "category": "First Aid",
+    "aliases": [
+      "savlon"
+    ],
+    "usedFor": {
+      "en": "For cleaning cuts and wounds. Do not drink."
+    },
+    "packAmount": "100 ml",
+    "packSize": "lotion of 100 ml"
+  },
+  {
+    "id": "p118",
+    "name": "Absorbent Cotton Roll",
+    "generic": "Cotton",
+    "form": "cotton",
+    "packType": "pack",
+    "mrp": 64,
+    "price": 60,
+    "rx": false,
+    "controlled": false,
+    "category": "First Aid",
+    "aliases": [
+      "cotton",
+      "rui"
+    ],
+    "usedFor": {
+      "en": "Clean cotton for wounds."
+    },
+    "packAmount": "100 g",
+    "packSize": "pack of 100 g"
+  },
+  {
+    "id": "p119",
+    "name": "Crepe Bandage 10 cm",
+    "generic": "Elastic bandage",
+    "form": "bandage",
+    "packType": "pack",
+    "mrp": 127,
+    "price": 120,
+    "rx": false,
+    "controlled": false,
+    "category": "First Aid",
+    "aliases": [
+      "crepe bandage",
+      "bandage"
+    ],
+    "usedFor": {
+      "en": "Elastic bandage for sprains."
+    },
+    "packAmount": "1 roll",
+    "packSize": "pack of 1 roll"
+  },
+  {
+    "id": "p120",
+    "name": "Omron BP Monitor HEM-7120",
+    "generic": "Blood pressure monitor",
+    "form": "device",
+    "packType": "box",
+    "mrp": 2226,
+    "price": 2100,
+    "rx": false,
+    "controlled": false,
+    "category": "Health Devices",
+    "aliases": [
+      "bp machine",
+      "bp monitor",
+      "omron"
+    ],
+    "usedFor": {
+      "en": "Machine to check blood pressure at home."
+    },
+    "packAmount": "1 machine",
+    "packSize": "box of 1 machine"
+  },
+  {
+    "id": "p121",
+    "name": "Digital Thermometer",
+    "generic": "Thermometer",
+    "form": "device",
+    "packType": "box",
+    "mrp": 223,
+    "price": 210,
+    "rx": false,
+    "controlled": false,
+    "category": "Health Devices",
+    "aliases": [
+      "thermometer"
+    ],
+    "usedFor": {
+      "en": "Digital thermometer for fever."
+    },
+    "packAmount": "1 thermometer",
+    "packSize": "box of 1 thermometer"
+  },
+  {
+    "id": "p122",
+    "name": "Accu-Chek Instant Glucometer",
+    "generic": "Blood glucose meter",
+    "form": "device",
+    "packType": "box",
+    "mrp": 1166,
+    "price": 1100,
+    "rx": false,
+    "controlled": false,
+    "category": "Health Devices",
+    "aliases": [
+      "glucometer",
+      "sugar machine",
+      "accu chek"
+    ],
+    "usedFor": {
+      "en": "Machine to check sugar at home."
+    },
+    "packAmount": "1 machine",
+    "packSize": "box of 1 machine"
+  },
+  {
+    "id": "p123",
+    "name": "Pulse Oximeter",
+    "generic": "Oxygen meter",
+    "form": "device",
+    "packType": "box",
+    "mrp": 954,
+    "price": 900,
+    "rx": false,
+    "controlled": false,
+    "category": "Health Devices",
+    "aliases": [
+      "oximeter",
+      "oxygen meter"
+    ],
+    "usedFor": {
+      "en": "Checks oxygen level and pulse."
+    },
+    "packAmount": "1 machine",
+    "packSize": "box of 1 machine"
+  },
+  {
+    "id": "p124",
+    "name": "N95 Face Mask",
+    "generic": "Face mask",
+    "form": "mask",
+    "packType": "pack",
+    "mrp": 159,
+    "price": 150,
+    "rx": false,
+    "controlled": false,
+    "category": "Health Devices",
+    "aliases": [
+      "mask",
+      "n95"
+    ],
+    "usedFor": {
+      "en": "Face masks."
+    },
+    "packAmount": "5 masks",
+    "packSize": "pack of 5 masks"
+  },
+  {
+    "id": "p125",
+    "name": "Alprax 0.25 Tablet",
+    "generic": "Alprazolam 0.25mg",
+    "form": "tablet",
+    "packType": "strip",
+    "mrp": 32,
+    "price": 30,
+    "rx": true,
+    "controlled": true,
+    "category": "Sleep",
+    "aliases": [
+      "alprax",
+      "alprazolam"
+    ],
+    "usedFor": {
+      "en": "For anxiety. Only with a prescription."
+    },
+    "tabletsPerPack": 15,
+    "packSize": "strip of 15 tablets",
+    "pill": {
+      "shape": "oval",
+      "color": "#ffffff"
+    },
+    "listed": false
+  },
+  {
+    "id": "p126",
+    "name": "Nitrest 10 Tablet",
+    "generic": "Zolpidem 10mg",
+    "form": "tablet",
+    "packType": "strip",
+    "mrp": 101,
+    "price": 95,
+    "rx": true,
+    "controlled": true,
+    "category": "Sleep",
+    "aliases": [
+      "nitrest",
+      "zolpidem"
+    ],
+    "usedFor": {
+      "en": "For sleep. Only with a prescription."
+    },
+    "tabletsPerPack": 10,
+    "packSize": "strip of 10 tablets",
+    "pill": {
+      "shape": "oblong",
+      "color": "#ffffff"
+    },
+    "listed": false
+  }
+]

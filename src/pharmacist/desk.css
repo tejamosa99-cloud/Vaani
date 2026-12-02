@@ -1,0 +1,101 @@
+/* Pharmacist desk: a work screen for trained staff. Denser than the customer app, same brand. */
+body { background: #f3f5f4; font-size: 16px; }
+.desk-muted { color: var(--ink-muted); }
+.desk-error { color: var(--danger); font-weight: 600; margin: 0; }
+.btn-danger { background: var(--danger); color: #fff; }
+.btn-danger:hover { background: #a3301f; }
+.btn:disabled { opacity: 0.45; cursor: not-allowed; }
+
+.desk-brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 700; font-size: 18px; color: var(--brand-ink); }
+
+/* PIN screen */
+.desk-pin { min-height: 100vh; display: grid; place-items: center; padding: 24px; }
+.desk-pin-card { width: min(420px, 100%); background: #fff; border-radius: var(--radius-lg); box-shadow: var(--shadow-pop); padding: 32px; display: grid; gap: 12px; }
+.desk-pin-card h1 { font-size: 24px; margin: 8px 0; }
+.desk-pin-card input { min-height: 56px; font-size: 24px; letter-spacing: 0.3em; padding: 0 16px; border: 2px solid var(--line); border-radius: var(--radius); }
+.desk-pin-card input:focus { outline: 3px solid var(--focus); border-color: transparent; }
+
+/* Layout */
+.desk { min-height: 100vh; display: flex; flex-direction: column; }
+.desk a.btn { text-decoration: none; }
+.desk-top { display: flex; align-items: center; gap: 16px; padding: 12px 24px; background: #fff; border-bottom: 1px solid var(--line); }
+.desk-top .desk-brand { margin-right: auto; }
+.desk-top .btn { min-height: 44px; font-size: 16px; padding: 0 14px; }
+.desk-live { display: inline-flex; align-items: center; gap: 6px; font-weight: 700; color: var(--save); font-size: 14px; }
+.desk-live i { width: 10px; height: 10px; border-radius: 50%; background: #22a55a; animation: deskblink 1.6s infinite; }
+@keyframes deskblink { 50% { opacity: 0.3; } }
+.desk-me { font-weight: 600; }
+.desk-banner { margin: 0; padding: 10px 24px; background: var(--warn-tint); color: var(--warn); font-weight: 600; }
+.desk-main { flex: 1; display: grid; grid-template-columns: 340px 1fr; min-height: 0; }
+@media (max-width: 900px) { .desk-main { grid-template-columns: 1fr; } }
+
+/* Queue */
+.desk-queue { background: #fff; border-right: 1px solid var(--line); padding: 18px; overflow: auto; }
+.desk-queue h2 { font-size: 17px; display: flex; align-items: center; gap: 8px; margin: 0 0 10px; }
+.desk-done-h { margin-top: 24px !important; color: var(--ink-muted); }
+.desk-count { background: var(--brand); color: #fff; border-radius: 999px; padding: 1px 10px; font-size: 14px; }
+.desk-queue ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.desk-empty { font-size: 15px; }
+.desk-item { width: 100%; text-align: left; display: grid; gap: 4px; padding: 12px 14px; border-radius: 12px; border: 2px solid var(--line); background: #fff; cursor: pointer; font: inherit; color: inherit; }
+.desk-item:hover { border-color: var(--brand); }
+.desk-item.active { border-color: var(--brand); background: var(--brand-tint); }
+.desk-item.waiting { border-left: 6px solid var(--voice); animation: desknew 1.2s ease-out 2; }
+@keyframes desknew { 0% { background: var(--voice-tint); } }
+.desk-item-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.desk-item-meds { font-size: 15px; }
+.desk-item-meta { font-size: 13px; color: var(--ink-muted); font-variant-numeric: tabular-nums; }
+.desk-chip { font-size: 12px; font-weight: 700; padding: 2px 8px; border-radius: 999px; white-space: nowrap; }
+.desk-chip.waiting { background: var(--voice); color: var(--voice-ink); }
+.desk-chip.in_review { background: var(--warn-tint); color: var(--warn); }
+.desk-chip.verified { background: #e3f4e8; color: var(--save); }
+.desk-chip.rejected { background: var(--danger-tint); color: var(--danger); }
+
+/* Detail */
+.desk-detail { padding: 22px 28px; overflow: auto; }
+.desk-placeholder { height: 60vh; display: grid; place-items: center; align-content: center; gap: 10px; text-align: center; color: var(--ink-muted); }
+.desk-review { display: grid; gap: 16px; }
+.desk-review-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; }
+.desk-review-head h1 { font-size: 24px; margin: 0 0 4px; }
+.desk-review-head h1 .desk-muted { font-size: 18px; font-weight: 500; }
+.desk-review-head p { margin: 0; }
+.desk-clock { font-variant-numeric: tabular-nums; color: var(--ink); }
+.desk-result-text { flex: 1; min-width: 240px; }
+.desk-result { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; margin: 0; padding: 12px 16px; border-radius: 12px; font-weight: 600; }
+.desk-result .btn { margin-left: auto; min-height: 44px; font-size: 16px; }
+.desk-result.verified { background: #e3f4e8; color: #14532d; }
+.desk-result.rejected { background: var(--danger-tint); color: var(--danger); }
+.desk-cols { display: grid; grid-template-columns: minmax(280px, 1fr) minmax(360px, 1.3fr); gap: 20px; align-items: start; }
+@media (max-width: 1100px) { .desk-cols { grid-template-columns: 1fr; } }
+.desk-col { background: #fff; border-radius: var(--radius); box-shadow: var(--shadow-card); padding: 18px; display: grid; gap: 12px; }
+.desk-col h2 { font-size: 18px; margin: 0; }
+.desk-col h3 { font-size: 15px; margin: 0; }
+.desk-file { width: 100%; max-height: 520px; object-fit: contain; border: 1px solid var(--line); border-radius: 10px; background: #fafafa; }
+iframe.desk-file { height: 520px; }
+
+/* Prescription on file, drawn as a paper slip */
+.desk-paper { background: #fffdf7; border: 1px solid #e8dfc8; border-radius: 6px; padding: 16px 18px; box-shadow: 0 1px 0 #e8dfc8, 0 3px 0 -1px #fffdf7, 0 4px 0 -1px #e8dfc8; font-size: 15px; }
+.desk-paper header { display: flex; justify-content: space-between; border-bottom: 2px solid var(--brand); padding-bottom: 6px; margin-bottom: 8px; }
+.desk-paper header span { color: var(--ink-muted); font-size: 13px; }
+.desk-paper p { margin: 4px 0; }
+.desk-paper-rx { font-size: 17px; font-weight: 600; font-family: "Segoe Script", "Bradley Hand", cursive, var(--font); color: #1d3f7a; }
+.desk-paper footer { margin-top: 8px; font-size: 12px; color: var(--ink-muted); }
+
+.desk-ai { background: var(--bg); border-radius: 12px; padding: 12px 14px; display: grid; gap: 4px; }
+.desk-ai p { margin: 0; }
+.desk-ai ul { margin: 4px 0 0; padding-left: 18px; font-size: 14px; color: var(--warn); }
+
+.desk-table { width: 100%; border-collapse: collapse; font-size: 15px; }
+.desk-table th { text-align: left; font-size: 13px; color: var(--ink-muted); font-weight: 600; padding: 6px 8px; border-bottom: 2px solid var(--line); }
+.desk-table td { padding: 10px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.desk-table tr.check { background: #fffaf0; }
+.desk-flag { display: block; font-size: 12px; font-weight: 700; color: var(--warn); }
+
+.desk-decide { display: grid; gap: 10px; border-top: 2px solid var(--line); padding-top: 14px; }
+.desk-tick { display: flex; align-items: flex-start; gap: 10px; font-size: 15px; cursor: pointer; }
+.desk-tick input { width: 22px; height: 22px; flex: none; accent-color: var(--brand); margin-top: 1px; }
+.desk-decide .btn-link { justify-self: start; font-size: 14px; min-height: 32px; }
+.desk-row { display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-end; }
+.desk-row label, .desk-decide > label.desk-grow { display: grid; gap: 4px; font-size: 14px; font-weight: 600; }
+.desk-grow { flex: 1; min-width: 220px; }
+.desk-decide input[type="date"], .desk-decide input:not([type]) { min-height: 44px; font: inherit; font-size: 16px; font-weight: 400; padding: 0 10px; border: 2px solid var(--line); border-radius: 10px; }
+.desk-decide .btn-lg { min-height: 56px; font-size: 18px; }

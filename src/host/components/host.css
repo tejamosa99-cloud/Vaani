@@ -1,0 +1,192 @@
+/* ---------- header ---------- */
+.hd { background: var(--surface); border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 20; }
+.hd-row { display: flex; align-items: center; justify-content: space-between; height: 76px; }
+.hd-logo { display: flex; align-items: center; gap: 12px; font-weight: 700; font-size: 28px; color: var(--brand-ink); letter-spacing: -0.3px; }
+.hd-actions { display: flex; align-items: center; gap: 10px; }
+.hd-btn { position: relative; display: inline-flex; align-items: center; gap: 10px; min-height: var(--tap); padding: 0 16px; border: 2px solid var(--line); border-radius: var(--radius); background: var(--surface); font-weight: 700; }
+.hd-btn:hover { border-color: var(--brand); }
+.hd-avatar { width: 36px; height: 36px; border-radius: 50%; background: var(--brand); color: #fff; display: grid; place-items: center; font-weight: 700; }
+.hd-avatar-lg { width: 52px; height: 52px; font-size: 22px; }
+.hd-account { position: relative; }
+.hd-menu { position: absolute; right: 0; top: calc(100% + 8px); width: 300px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow-pop); padding: 16px; display: grid; gap: 14px; z-index: 30; }
+.hd-menu-who { display: flex; align-items: center; gap: 12px; }
+.hd-menu-who b { font-size: 20px; }
+/* Phones: keep the words, just put them under the icon. */
+@media (max-width: 520px) {
+  .hd-btn { flex-direction: column; gap: 2px; padding: 4px 12px; font-size: 14px; line-height: 1.1; }
+  .hd-avatar { width: 28px; height: 28px; font-size: 15px; }
+  .hd-count { position: absolute; top: -8px; right: -8px; }
+  .hd-logo { font-size: 24px; }
+}
+/* ---------- app language (header button + chooser) ---------- */
+.hd-lang span { max-width: 9em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.lang-backdrop { position: fixed; inset: 0; z-index: 95; background: rgba(10, 20, 25, 0.6); display: flex; align-items: flex-end; justify-content: center; }
+.lang-sheet { width: 100%; max-width: 760px; max-height: 88vh; overflow: auto; background: var(--surface); border-radius: var(--radius-lg) var(--radius-lg) 0 0; padding: 22px 20px 28px; }
+.lang-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; margin-bottom: 18px; }
+.lang-head h2 { font-size: 26px; margin-bottom: 4px; }
+.lang-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
+.lang-opt { position: relative; display: flex; flex-direction: column; align-items: flex-start; gap: 2px; min-height: 76px; padding: 12px 14px; border: 2px solid var(--line); border-radius: var(--radius); background: var(--surface); text-align: left; }
+.lang-opt b { font-size: 22px; line-height: 1.25; }
+.lang-opt small { font-size: 15px; color: var(--ink-muted); }
+.lang-opt:hover { border-color: var(--brand); }
+.lang-opt.on { border-color: var(--brand); background: var(--brand-tint); }
+.lang-tick { position: absolute; top: 8px; right: 8px; width: 28px; height: 28px; border-radius: 50%; background: var(--brand); color: #fff; display: grid; place-items: center; }
+@media (min-width: 760px) { .lang-backdrop { align-items: center; padding: 24px; } .lang-sheet { border-radius: var(--radius-lg); } }
+@media (max-width: 520px) { .hd-lang span { max-width: 5.5em; } .lang-grid { grid-template-columns: 1fr 1fr; } }
+.hd-count { background: var(--brand); color: #fff; border-radius: 999px; min-width: 30px; height: 30px; padding: 0 8px; display: grid; place-items: center; font-size: 16px; }
+
+/* ---------- voice hero ---------- */
+.hero { background: var(--brand); color: #fff; padding: 44px 0 52px; position: relative; overflow: hidden; }
+.hero::before { content: ""; position: absolute; width: 520px; height: 520px; right: -140px; top: -180px; border-radius: 50%; background: rgba(255, 255, 255, 0.06); }
+.hero-inner { position: relative; display: grid; grid-template-columns: 1.15fr 1fr; gap: 32px; align-items: center; }
+.hero-actions { display: flex; justify-content: center; gap: 28px; }
+.hero-hello { font-size: 22px; opacity: 0.92; margin-bottom: 10px; }
+.hero h1 { font-size: var(--fs-h1); margin-bottom: 14px; }
+.hero-sub { font-size: 20px; opacity: 0.92; max-width: 540px; margin-bottom: 24px; }
+.hero-steps { display: flex; gap: 10px; flex-wrap: wrap; list-style: none; padding: 0; margin: 0; }
+.hero-steps li { display: flex; align-items: center; gap: 10px; background: rgba(255, 255, 255, 0.14); border-radius: 999px; padding: 6px 18px 6px 6px; font-weight: 700; font-size: 18px; }
+.hero-steps span { width: 34px; height: 34px; border-radius: 50%; background: var(--voice); color: var(--voice-ink); display: grid; place-items: center; }
+@media (max-width: 760px) {
+  .hero { padding: 32px 0 40px; }
+  .hero-inner { grid-template-columns: 1fr; text-align: center; }
+  .hero-sub { margin-left: auto; margin-right: auto; }
+  .hero-steps { justify-content: center; }
+  .hero-actions { gap: 16px; }
+}
+
+/* ---------- page ---------- */
+.page { padding-bottom: 24px; }
+.sec { margin: 32px 0; }
+.sec h2 { font-size: var(--fs-h2); margin-bottom: 16px; }
+
+.search { display: flex; align-items: center; gap: 12px; background: var(--surface); border: 2px solid var(--line); border-radius: var(--radius); padding: 0 18px; min-height: 64px; color: var(--ink-muted); }
+.search:focus-within { border-color: var(--brand); }
+.search input { flex: 1; border: 0; outline: none; background: transparent; font-size: 20px; color: var(--ink); min-height: 60px; }
+
+.cats { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 12px; }
+.cat { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; min-height: 150px; padding: 12px; border: 2px solid var(--line); border-radius: var(--radius); background: var(--surface); font-weight: 700; text-align: center; line-height: 1.25; }
+.cat:hover { border-color: var(--brand); }
+.cat.active { border-color: var(--brand); background: var(--brand-tint); color: var(--brand-ink); }
+
+/* ---------- products ---------- */
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 18px; }
+.prod { padding: 16px; display: flex; flex-direction: column; gap: 6px; }
+.prod-pic { display: grid; place-items: center; padding: 6px 0; margin-bottom: 4px; }
+.prod-name { font-size: 20px; }
+.prod-pack { font-size: var(--fs-small); }
+.prod-rx { display: inline-flex; align-items: center; gap: 6px; width: fit-content; background: var(--rx-tint); color: var(--rx); font-weight: 700; font-size: var(--fs-small); padding: 4px 10px; border-radius: 8px; }
+.prod-price { display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px; margin: 6px 0 10px; }
+.prod-now { font-size: 26px; font-weight: 700; }
+.prod-save { color: var(--save); font-weight: 700; font-size: var(--fs-small); }
+.prod .btn { margin-top: auto; }
+.prod-inCart { margin-top: auto; display: flex; align-items: center; gap: 12px; }
+.prod-inCart-label { font-weight: 700; color: var(--brand-ink); }
+
+/* ---------- sticky bottom bar ---------- */
+.cartbar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 25; background: var(--surface); border-top: 1px solid var(--line); box-shadow: 0 -6px 20px rgba(26, 31, 36, 0.08); padding: 12px 0; }
+.cartbar-row { display: flex; gap: 12px; align-items: center; }
+.cartbar-row > * { flex: 1; }
+.cartbar-order { display: flex; gap: 10px; }
+.cartbar-order > * { flex: 1; }
+.cartbar-cart { justify-content: space-between; min-height: 64px; }
+.cartbar-go { display: inline-flex; align-items: center; gap: 6px; }
+@media (max-width: 520px) { .cartbar-row { flex-direction: column; align-items: stretch; } }
+
+/* ---------- cart drawer ---------- */
+.drawer-backdrop { position: fixed; inset: 0; background: rgba(10, 20, 25, 0.55); z-index: 40; }
+.drawer { position: absolute; right: 0; top: 0; bottom: 0; width: 460px; max-width: 100%; background: var(--surface); padding: 22px; overflow-y: auto; }
+.drawer-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
+.drawer-empty { padding: 24px 0; font-size: 20px; }
+.drawer-lines { list-style: none; padding: 0; margin: 0; }
+.drawer-line { display: grid; grid-template-columns: auto 1fr auto; gap: 14px; align-items: center; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.drawer-info { display: flex; flex-direction: column; gap: 2px; }
+.drawer-voice { display: inline-flex; align-items: center; gap: 4px; font-size: 15px; font-weight: 700; color: var(--warn); }
+.drawer-total { display: flex; justify-content: space-between; align-items: baseline; padding-top: 18px; font-size: 22px; }
+@media (max-width: 520px) { .drawer-line { grid-template-columns: auto 1fr; } .drawer-line .qty { grid-column: 2; width: fit-content; } }
+
+/* ---------- Aarogya home sections ---------- */
+.sec-sub { margin: -8px 0 16px; }
+.regular-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 18px; }
+.regular { padding: 16px; display: flex; flex-direction: column; gap: 4px; }
+.regular-art { display: grid; place-items: center; min-height: 110px; margin-bottom: 8px; }
+.regular-native { font-size: 24px; font-weight: 700; }
+.regular-name { font-size: 20px; }
+.regular-used { font-weight: 700; color: var(--brand-ink); margin-top: 4px; }
+.regular-used-en { font-size: var(--fs-small); }
+.regular-meta { font-size: var(--fs-small); margin-bottom: 8px; }
+.regular-rx { display: inline-flex; align-items: center; gap: 6px; width: fit-content; font-weight: 700; font-size: var(--fs-small); padding: 4px 10px; border-radius: 8px; margin-bottom: 8px; }
+.regular-rx.expired, .regular-rx.todo { background: var(--warn-tint); color: var(--warn); }
+.regular-rx.ok { background: #e3f4e8; color: var(--save); }
+.regular .btn { margin-top: auto; }
+.regular-soon { justify-content: center; align-items: center; text-align: center; border-style: dashed; box-shadow: none; opacity: 0.75; min-height: 160px; }
+
+.samples { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 12px; }
+.sample { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; padding: 14px 16px; text-align: left; border: 2px solid var(--line); }
+.sample:hover { border-color: var(--brand); }
+.sample-tag { font-size: 14px; font-weight: 700; color: var(--brand-ink); background: var(--brand-tint); padding: 2px 10px; border-radius: 999px; }
+.sample-text { font-size: 20px; font-weight: 700; }
+.sample-en { font-size: var(--fs-small); }
+
+.app-footer { padding: 20px 0 140px; color: var(--ink-muted); border-top: 1px solid var(--line); }
+
+.show-more { display: block; margin: 20px auto 0; }
+
+/* ---------- Easy Mode pill, text size, search mic ---------- */
+.hd-easy { font-size: 14px; font-weight: 700; letter-spacing: 0.2px; color: var(--brand-ink); background: var(--brand-tint); border: 1px solid #b9ddd5; border-radius: 999px; padding: 3px 10px; white-space: nowrap; }
+.hd-textsize { display: inline-flex; gap: 6px; }
+.hd-btn-sm { padding: 0 12px; font-size: 18px; min-width: 52px; justify-content: center; }
+.hd-btn-sm:disabled { opacity: 0.4; cursor: default; }
+@media (max-width: 520px) {
+  .hd-row { height: auto; min-height: 76px; flex-wrap: wrap; row-gap: 8px; padding-top: 8px; padding-bottom: 8px; }
+  .hd-btn-sm { min-width: 44px; padding: 0 8px; font-size: 16px; }
+  .hd-easy { font-size: 12px; padding: 2px 8px; }
+}
+.search-mic { flex: none; display: grid; place-items: center; width: 48px; height: 48px; border-radius: 50%; border: 2px solid var(--line); background: var(--surface); color: var(--brand-ink); }
+.search-mic:hover { border-color: var(--brand); }
+
+/* ---------- refill nudge (v2 preview) ---------- */
+.refill { padding: 20px; border: 2px solid var(--brand); background: var(--brand-tint); display: grid; gap: 14px; }
+.refill-tag { justify-self: start; font-size: 14px; font-weight: 700; color: var(--warn); background: var(--warn-tint); border-radius: 999px; padding: 3px 10px; }
+.refill-row { display: flex; align-items: center; gap: 16px; }
+.refill-art { flex: none; }
+.refill-text { font-size: 22px; font-weight: 700; color: var(--brand-ink); line-height: 1.35; margin: 0; }
+.refill-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.refill-actions .btn { flex: 1 1 160px; }
+@media (max-width: 520px) { .refill-row { flex-direction: column; align-items: flex-start; } .refill-text { font-size: 20px; } }
+
+/* ---------- "Show the strip" on the home screen ---------- */
+.hero-right { display: grid; gap: 14px; justify-items: center; }
+.hero-privacy { margin: 0; font-size: 15px; opacity: 0.9; text-align: center; max-width: 420px; }
+.sample-photos { width: 100%; max-width: 460px; background: rgba(255, 255, 255, 0.1); border-radius: var(--radius-lg); padding: 10px 12px 12px; }
+.sample-photos-label { font-size: 15px; font-weight: 700; margin-bottom: 8px; text-align: center; }
+.sample-photos-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+.sample-photo { display: grid; gap: 4px; justify-items: center; background: #fff; color: var(--ink); border-radius: 10px; padding: 6px 4px; font-size: 13px; font-weight: 700; line-height: 1.2; transition: transform 0.15s; }
+.sample-photo:hover { transform: translateY(-2px); }
+.sample-photo img { width: 100%; height: 52px; object-fit: cover; border-radius: 6px; }
+@media (max-width: 420px) { .sample-photos-row { grid-template-columns: repeat(2, 1fr); } }
+
+/* ---------- install the app (phones) ---------- */
+.install { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; padding: 18px 20px; margin: 24px 0 8px; border: 2px solid var(--brand-tint); }
+.install-text { flex: 1 1 220px; display: grid; gap: 4px; }
+.install-text b { font-size: 20px; color: var(--brand-ink); }
+.install-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+
+/* ---------- mobile version ---------- */
+/* Room for the fixed Speak / Show strip bar, plus the iPhone home bar. */
+.cartbar { padding-bottom: calc(12px + env(safe-area-inset-bottom)); }
+.vaani-pill { white-space: nowrap; }
+@media (max-width: 520px) {
+  /* The header scrolls away on phones: the bottom bar already has Speak and Show strip. */
+  .hd { position: static; }
+  .hd-row { height: auto; padding: 8px 16px 10px; flex-wrap: wrap; gap: 8px; }
+  .hd-actions { width: 100%; justify-content: space-between; gap: 6px; }
+  .hd-actions > * { flex: 1 1 0; min-width: 0; }
+  .hd-actions > .hd-textsize { flex: 0 0 auto; }
+  .hd-actions .hd-btn { width: 100%; justify-content: center; min-height: 52px; min-width: 0; padding: 4px 4px; }
+  .vaani-pill { font-size: 18px; padding: 0 12px; }
+  .install-actions { width: 100%; flex-direction: column; }
+}
+/* Installed app (opened from the home screen): keep clear of the phone's notch / status bar. */
+@media (display-mode: standalone) {
+  .hd { padding-top: env(safe-area-inset-top); }
+}

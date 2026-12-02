@@ -1,0 +1,16 @@
+.ill-frame { display: inline-block; flex: none; border-radius: 22%; overflow: hidden; line-height: 0; }
+.ill-frame svg { display: block; }
+
+.ill-animate .ill-drip { animation: ill-drip 2.4s ease-in infinite; }
+.ill-animate .ill-float { animation: ill-float 3s ease-in-out infinite; }
+.ill-animate .ill-pulse { animation: ill-pulse 1.6s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+.ill-animate .ill-puff { animation: ill-puff 1.8s ease-out infinite; }
+.ill-animate .ill-twinkle { animation: ill-twinkle 2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+.ill-animate .ill-wave { animation: ill-wave 1.8s ease-in-out infinite; }
+
+@keyframes ill-drip { 0% { transform: translateY(-3px); opacity: 0; } 20% { opacity: 1; } 100% { transform: translateY(12px); opacity: 0; } }
+@keyframes ill-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
+@keyframes ill-pulse { 0%, 100% { opacity: 0.4; transform: scale(0.9); } 50% { opacity: 1; transform: scale(1.1); } }
+@keyframes ill-puff { 0% { transform: translateX(4px); opacity: 0; } 30% { opacity: 1; } 100% { transform: translateX(-8px); opacity: 0; } }
+@keyframes ill-twinkle { 0%, 100% { transform: scale(0.5); opacity: 0.4; } 50% { transform: scale(1.1); opacity: 1; } }
+@keyframes ill-wave { 0%, 100% { transform: rotate(-6deg); } 50% { transform: rotate(10deg); } }

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480">
+<defs>
+  <linearGradient id="foil" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e9edf1"/><stop offset=".5" stop-color="#cdd4db"/><stop offset="1" stop-color="#e4e8ec"/></linearGradient>
+  <filter id="blur"><feGaussianBlur stdDeviation="11"/></filter>
+  <radialGradient id="glare" cx=".45" cy=".35" r=".55"><stop offset="0" stop-color="#fff" stop-opacity="1"/><stop offset=".55" stop-color="#fff" stop-opacity=".85"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="800" height="480" fill="#d9cbb3"/>
+<g >
+  <g transform="rotate(-3 400 240)">
+    <rect x="40" y="40" width="720" height="400" rx="26" fill="url(#foil)" stroke="#9aa5ae" stroke-width="3"/>
+    <rect x="40" y="40" width="720" height="130" rx="26" fill="#1f5f8b"/>
+    <rect x="40" y="130" width="720" height="40" fill="#1f5f8b"/>
+    <text x="80" y="115" font-family="Arial, Helvetica, sans-serif" font-size="68" font-weight="700" fill="#fff">GLYCOMET</text>
+    <text x="82" y="156" font-family="Arial, Helvetica, sans-serif" font-size="27" fill="#e6f0f7">Metformin Hydrochloride Tablets IP</text>
+    <rect x="68" y="199" width="104" height="92" rx="30" fill="#f4f6f8" stroke="#b6c0c9" stroke-width="3"/>
+<circle cx="120" cy="245" r="27" fill="#fff" stroke="#9aa5ae" stroke-width="3"/>
+<rect x="203" y="199" width="104" height="92" rx="30" fill="#f4f6f8" stroke="#b6c0c9" stroke-width="3"/>
+<circle cx="255" cy="245" r="27" fill="#fff" stroke="#9aa5ae" stroke-width="3"/>
+<rect x="338" y="199" width="104" height="92" rx="30" fill="#f4f6f8" stroke="#b6c0c9" stroke-width="3"/>
+<circle cx="390" cy="245" r="27" fill="#fff" stroke="#9aa5ae" stroke-width="3"/>
+<rect x="473" y="199" width="104" height="92" rx="30" fill="#f4f6f8" stroke="#b6c0c9" stroke-width="3"/>
+<circle cx="525" cy="245" r="27" fill="#fff" stroke="#9aa5ae" stroke-width="3"/>
+<rect x="608" y="199" width="104" height="92" rx="30" fill="#f4f6f8" stroke="#b6c0c9" stroke-width="3"/>
+<circle cx="660" cy="245" r="27" fill="#fff" stroke="#9aa5ae" stroke-width="3"/>
+<rect x="68" y="319" width="104" height="92" rx="30" fill="#f4f6f8" stroke="#b6c0c9" stroke-width="3"/>
+<circle cx="120" cy="365" r="27" fill="#fff" stroke="#9aa5ae" stroke-width="3"/>
+<rect x="203" y="319" width="104" height="92" rx="30" fill="#f4f6f8" stroke="#b6c0c9" stroke-width="3"/>
+<circle cx="255" cy="365" r="27" fill="#fff" stroke="#9aa5ae" stroke-width="3"/>
+<rect x="338" y="319" width="104" height="92" rx="30" fill="#f4f6f8" stroke="#b6c0c9" stroke-width="3"/>
+<circle cx="390" cy="365" r="27" fill="#fff" stroke="#9aa5ae" stroke-width="3"/>
+<rect x="473" y="319" width="104" height="92" rx="30" fill="#f4f6f8" stroke="#b6c0c9" stroke-width="3"/>
+<circle cx="525" cy="365" r="27" fill="#fff" stroke="#9aa5ae" stroke-width="3"/>
+<rect x="608" y="319" width="104" height="92" rx="30" fill="#f4f6f8" stroke="#b6c0c9" stroke-width="3"/>
+<circle cx="660" cy="365" r="27" fill="#fff" stroke="#9aa5ae" stroke-width="3"/>
+    <path d="M470 52 L760 52 L760 168 L742 150 L720 172 L700 146 L676 170 L652 148 L630 168 L606 144 L584 166 L560 142 L540 164 L516 140 L494 160 L470 136 Z" fill="#b8c0c7" stroke="#8d969e" stroke-width="3"/>
+<path d="M480 70 L750 66 M484 96 L748 92 M488 122 L700 118" stroke="#a3acb4" stroke-width="4"/>
+  </g>
+</g>
+
+<text x="790" y="470" text-anchor="end" font-family="Arial, sans-serif" font-size="16" fill="#6b5d45">Sample drawing for the demo – not a real product photo</text>
+</svg>

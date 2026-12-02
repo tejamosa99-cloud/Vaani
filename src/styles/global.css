@@ -1,0 +1,35 @@
+@import "./tokens.css";
+
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { font-family: var(--font); font-size: var(--fs-body); line-height: 1.5; color: var(--ink); background: var(--bg); -webkit-font-smoothing: antialiased; }
+h1, h2, h3 { line-height: 1.2; margin: 0; }
+p { margin: 0; }
+button { font: inherit; color: inherit; cursor: pointer; }
+input { font: inherit; color: inherit; }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+
+.container { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+.muted { color: var(--ink-muted); }
+
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: var(--tap); padding: 0 24px; border-radius: var(--radius); border: 2px solid transparent; font-weight: 700; font-size: var(--fs-body); }
+.btn-primary { background: var(--brand); color: #fff; }
+.btn-primary:hover { background: var(--brand-dark); }
+.btn-outline { background: var(--surface); color: var(--brand-ink); border-color: var(--brand); }
+.btn-outline:hover { background: var(--brand-tint); }
+.btn-link { background: none; border: 0; color: var(--brand-ink); text-decoration: underline; text-underline-offset: 5px; padding: 0 8px; }
+.btn-lg { min-height: 64px; font-size: 20px; }
+.btn-block { width: 100%; }
+.btn:disabled { opacity: 0.45; cursor: not-allowed; }
+
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow-card); }
+
+/* Quantity stepper: big − / + targets, shared by storefront and Vaani */
+.qty { display: inline-flex; align-items: center; border: 2px solid var(--brand); border-radius: var(--radius); overflow: hidden; background: var(--surface); }
+.qty button { width: 52px; height: 52px; border: 0; background: var(--brand-tint); color: var(--brand-ink); display: grid; place-items: center; }
+.qty button:hover { background: #cde6e1; }
+.qty output { min-width: 46px; text-align: center; font-weight: 700; font-size: 20px; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}

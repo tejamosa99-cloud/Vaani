@@ -1,0 +1,3 @@
+.pack-art { display: block; max-width: 100%; height: auto; }
+.pill-count { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; }
+.pill-count-more { font-weight: 700; color: var(--ink-muted); margin-left: 6px; }

@@ -1,0 +1,19 @@
+.login-backdrop { position: fixed; inset: 0; z-index: 70; background: rgba(10, 20, 25, 0.6); display: flex; align-items: flex-end; justify-content: center; }
+.login-sheet { width: 100%; max-width: 480px; background: var(--surface); border-radius: var(--radius-lg) var(--radius-lg) 0 0; overflow: hidden; }
+@media (min-width: 760px) { .login-backdrop { align-items: center; padding: 24px; } .login-sheet { border-radius: var(--radius-lg); } }
+.login-head { display: flex; align-items: center; justify-content: space-between; padding: 16px 20px; border-bottom: 1px solid var(--line); }
+.login-head h2 { font-size: 24px; }
+.login-body { display: flex; flex-direction: column; align-items: stretch; gap: 14px; padding: 22px 22px 26px; }
+.login-icon { align-self: center; width: 76px; height: 76px; border-radius: 50%; background: var(--brand-tint); color: var(--brand-ink); display: grid; place-items: center; }
+.login-label { font-size: 22px; font-weight: 700; }
+.login-phone { display: flex; align-items: center; border: 2px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.login-phone:focus-within { border-color: var(--brand); }
+.login-phone span { padding: 0 14px; font-size: 22px; font-weight: 700; color: var(--ink-muted); border-right: 2px solid var(--line); align-self: stretch; display: grid; place-items: center; background: var(--bg); }
+.login-phone input { flex: 1; border: 0; outline: none; min-height: 64px; padding: 0 14px; font-size: 24px; letter-spacing: 1px; }
+.login-code { min-height: 72px; border: 2px solid var(--line); border-radius: var(--radius); text-align: center; font-size: 34px; letter-spacing: 14px; font-weight: 700; }
+.login-code:focus, .login-input:focus { border-color: var(--brand); outline: none; }
+.login-input { min-height: 64px; border: 2px solid var(--line); border-radius: var(--radius); padding: 0 16px; font-size: 22px; }
+.login-demo { background: var(--voice-tint); border-radius: var(--radius-sm); padding: 10px 14px; }
+.login-demo b { font-size: 22px; letter-spacing: 3px; }
+.login-error { color: var(--danger); font-weight: 700; }
+.login-links { display: flex; justify-content: space-between; flex-wrap: wrap; }

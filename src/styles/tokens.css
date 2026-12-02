@@ -1,0 +1,48 @@
+/*
+ * Design tokens. Audience: older and first-time smartphone users.
+ *  - Large type (18px base), big tap targets (56px+), strong contrast.
+ *  - One colour per meaning: TEAL = shop / add / confirm, MARIGOLD = speak (voice), RED = recording.
+ */
+:root {
+  --brand: #0b6e63;
+  --brand-dark: #07564d;
+  --brand-ink: #05413a;
+  --brand-tint: #e2f1ee;
+
+  --voice: #f6b73c;
+  --voice-dark: #e8a21d;
+  --voice-ink: #1a1f24;
+  --voice-tint: #fff4dc;
+  --voice-ring: rgba(246, 183, 60, 0.5);
+
+  --save: #1d7a3a;
+  --warn: #7a4b00;
+  --warn-tint: #ffefc7;
+  --rx: #1d4e89;
+  --rx-tint: #e6eef9;
+  --danger: #c0392b;
+  --danger-tint: #fdecea;
+  --focus: #b45309;
+
+  --ink: #1a1f24;
+  --ink-muted: #46525c;
+  --line: #e4ddd1;
+  --bg: #faf6ef;
+  --surface: #ffffff;
+
+  --radius-sm: 10px;
+  --radius: 16px;
+  --radius-lg: 24px;
+  --shadow-card: 0 2px 6px rgba(26, 31, 36, 0.06), 0 1px 2px rgba(26, 31, 36, 0.05);
+  --shadow-pop: 0 12px 32px rgba(26, 31, 36, 0.18);
+  --tap: 56px;
+
+  --font: "Lexend", "Noto Sans Devanagari", "Noto Sans Telugu", "Noto Sans Tamil",
+    "Noto Sans Bengali", "Noto Sans Kannada", "Noto Sans Malayalam", "Noto Sans Gujarati",
+    "Noto Sans Gurmukhi", "Noto Sans Oriya", "Noto Nastaliq Urdu", "Noto Sans Arabic", "Noto Sans Ol Chiki",
+    "Noto Sans Meetei Mayek", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --fs-body: 18px;
+  --fs-small: 16px;
+  --fs-h1: clamp(30px, 4.4vw, 44px);
+  --fs-h2: 26px;
+}
