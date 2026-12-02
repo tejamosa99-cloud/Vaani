@@ -6,7 +6,7 @@
  */
 import { useSyncExternalStore } from "react";
 import { REVIEWED, SOURCE, fill } from "../../shared/texts.js";
-import { languageInfo, normalizeLang } from "../../shared/languages.js";
+import { LANGUAGES, languageInfo, normalizeLang } from "../../shared/languages.js";
 import { api } from "../services/apiClient.js";
 import { storage } from "../services/storage.js";
 
@@ -70,6 +70,39 @@ export function setAppLang(code) {
 }
 
 export const useAppLang = () => useSyncExternalStore((cb) => { langListeners.add(cb); return () => langListeners.delete(cb); }, () => appLang);
+
+// ---------- First launch: has she chosen a language yet, and how? ----------
+// Saved on the device; if storage is blocked, it is still kept here for this session.
+const VOICE_KEY = "aarogya.chosenByVoice";
+let langChoice = { chosen: storage.get(APP_LANG_KEY) != null, byVoice: storage.get(VOICE_KEY) === "1" };
+
+/** The phone/browser language if the app has it (any of the 23), else English. */
+export function deviceLang() {
+  return normalizeLang(typeof navigator !== "undefined" ? navigator.language : "") ?? "en";
+}
+
+/** First-launch order: the phone's language, then Telugu, Hindi, English, then the rest. */
+export function firstLaunchOrder() {
+  const first = [...new Set([deviceLang(), "te", "hi", "en"])];
+  return [...first.map(languageInfo), ...LANGUAGES.filter((l) => !first.includes(l.code))];
+}
+
+/** The first-launch choice (by tap, or by voice after she confirmed it). */
+export function chooseFirstLanguage(code, { byVoice = false } = {}) {
+  langChoice = { chosen: true, byVoice };
+  storage.set(VOICE_KEY, byVoice ? "1" : null);
+  setAppLang(code); // saves the language and notifies every screen
+}
+
+/** "Restart demo": forget the language choice, so the first-launch screen shows again. */
+export function resetLanguageChoice() {
+  langChoice = { chosen: false, byVoice: false };
+  storage.set(VOICE_KEY, null);
+  setAppLang("en");
+  storage.set(APP_LANG_KEY, null);
+}
+
+export const useLangChoice = () => useSyncExternalStore((cb) => { langListeners.add(cb); return () => langListeners.delete(cb); }, () => langChoice);
 
 /** u("key", vars) in the app's language (English until a translation arrives). Re-renders on change. */
 export function useUi() {

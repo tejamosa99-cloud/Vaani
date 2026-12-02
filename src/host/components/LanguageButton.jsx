@@ -3,6 +3,22 @@ import { GlobeIcon, CloseIcon, CheckIcon } from "../../ui/icons.jsx";
 import { LANGUAGES } from "../../../shared/languages.js";
 import { setAppLang, useUi } from "../../vaani/i18n.js";
 
+/** Every language as a tile in its own script (English name below). Also used on the first-launch screen. */
+export function LanguageGrid({ list, value, onPick, labelledBy }) {
+  return (
+    <div className="lang-grid" role="radiogroup" aria-labelledby={labelledBy}>
+      {list.map((l) => (
+        <button key={l.code} type="button" role="radio" aria-checked={l.code === value} className={`lang-opt ${l.code === value ? "on" : ""}`}
+          dir={l.rtl ? "rtl" : undefined} onClick={() => onPick(l.code)}>
+          <b lang={l.code}>{l.native}</b>
+          <small lang="en">{l.name}</small>
+          {l.code === value && <span className="lang-tick"><CheckIcon size={18} /></span>}
+        </button>
+      ))}
+    </div>
+  );
+}
+
 /** Header button: the whole app's language. Every scheduled Indian language + English, each in its own script. */
 export default function LanguageButton() {
   const u = useUi();
@@ -33,16 +49,7 @@ export default function LanguageButton() {
               </div>
               <button className="btn btn-outline" onClick={() => setOpen(false)}><CloseIcon /> {u("ui.close")}</button>
             </div>
-            <div className="lang-grid" role="radiogroup">
-              {list.map((l) => (
-                <button key={l.code} role="radio" aria-checked={l.code === u.lang} className={`lang-opt ${l.code === u.lang ? "on" : ""}`}
-                  onClick={() => { setAppLang(l.code); setOpen(false); }}>
-                  <b lang={l.code}>{l.native}</b>
-                  <small>{l.name}</small>
-                  {l.code === u.lang && <span className="lang-tick"><CheckIcon size={18} /></span>}
-                </button>
-              ))}
-            </div>
+            <LanguageGrid list={list} value={u.lang} onPick={(code) => { setAppLang(code); setOpen(false); }} />
           </div>
         </div>
       )}
