@@ -34,6 +34,8 @@ const NOT_READ = { title: "err.notRead", detail: "err.notReadSub" };
  * "verifying" is the human in the loop: a pharmacist checks a prescription that nobody has verified yet.
  */
 const POLL_MS = 1500;
+/** Orders made of her own words: their screens follow the language she spoke. */
+const SPOKEN_SOURCES = new Set(["voice", "text", "sample"]);
 const MIN_VOICED_MS = 300; // at least this much sound loud enough to be speech
 export function useVaaniOrder(profile) {
   const recorder = useVoiceRecorder();
@@ -107,7 +109,10 @@ export function useVaaniOrder(profile) {
   /** Fixed texts and these products' names in the language the customer used, then the next screen. */
   const showResult = useCallback(async (res) => {
     const ids = [...(res.lines ?? []), ...(res.problems ?? [])].map((x) => x.product?.id).filter(Boolean);
-    await Promise.race([loadTexts(getAppLang(), ids), new Promise((r) => setTimeout(r, 8000))]); // English meanwhile if slow
+    // The app's language, and the language she spoke (the result screens follow it, see displayLang).
+    const spoken = shortLang(res.language);
+    const langs = [...new Set([getAppLang(), ...(spoken ? [spoken] : [])])];
+    await Promise.race([Promise.all(langs.map((l) => loadTexts(l, ids))), new Promise((r) => setTimeout(r, 8000))]); // English meanwhile if slow
     setResult(res);
     setLines(res.lines ?? []);
     const intent = res.order?.intent;
@@ -431,8 +436,17 @@ export function useVaaniOrder(profile) {
     openVerification.current = null;
   }, []);
 
-  /** Everything shown and read aloud is in ONE language: the app's (picked in the header). */
-  const displayLang = appLang;
+  /**
+   * Everything shown and read aloud is in ONE language at a time:
+   *  - after she has spoken (voice, typed words, samples): the language she SPOKE, so Tamil speech gets Tamil
+   *    Check / Confirm / read-aloud screens even when the app is in Telugu;
+   *  - before that: the language picked on "I will speak in", else the app's language (header).
+   * Prescriptions, strip photos and "Order again" have no spoken language: the picked one, else the app's.
+   */
+  const spokenLang = result && SPOKEN_SOURCES.has(source) ? shortLang(result.language) : null;
+  const pickedLang = chosenLanguage && chosenLanguage !== "auto" ? shortLang(chosenLanguage) : null;
+  const displayLang = spokenLang ?? pickedLang ?? appLang;
+  useEffect(() => { if (displayLang !== appLang) loadTexts(displayLang); }, [displayLang, appLang]); // its screens' texts
 
   return {
     status, phase, source, upload, language, setLanguage, displayLang, result, lines, placed, error,

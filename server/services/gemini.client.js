@@ -62,7 +62,14 @@ async function callModel(model, { systemInstruction, parts, schema, maxOutputTok
     },
   });
   if (!response.text) throw new AppError("The AI returned an empty answer. Please try again.", { code: "AI_EMPTY", status: 502 });
-  return JSON.parse(response.text);
+  return parseJson(response.text);
+}
+
+/** The answer as JSON. Light models sometimes write a broken "\u" escape inside Indian-language text: keep it as text. */
+function parseJson(text) {
+  try { return JSON.parse(text); } catch (error) {
+    try { return JSON.parse(text.replace(/\\u(?![0-9a-fA-F]{4})/g, "\\\\u")); } catch { throw error; }
+  }
 }
 
 /**
@@ -92,6 +99,10 @@ export async function generateJson(args) {
         // wait for this model than fall back to a weaker one (listening: see gemini-stt.js).
         if (isQuota(error) || !(args.keepTrying ?? []).includes(model)) coolingUntil.set(model, Date.now() + (isQuota(error) ? QUOTA_COOL_MS : COOL_MS));
         console.warn(`[gemini] ${model}: ${status(error)} after ${Date.now() - t} ms, trying the next model`);
+        continue;
+      }
+      if (error instanceof SyntaxError && model !== models.at(-1)) {
+        console.warn(`[gemini] ${model}: unreadable JSON (${error.message}), trying the next model`);
         continue;
       }
       throw toAppError(error);
