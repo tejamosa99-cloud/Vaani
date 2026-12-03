@@ -174,7 +174,7 @@ Without a key the server starts, but every AI step answers "The AI is not set up
 
 **Models.** `GEMINI_MODEL` is tried first, then `GEMINI_FALLBACK_MODELS` in order. A model that is overloaded (503) or too slow (`AI_TIMEOUT_MS`, 15 s) is skipped for 1 minute; one that is out of free quota (429) for 10 minutes. If every model is busy, the last one is retried twice (after 1 s and 2.5 s). The server log shows which model answered, and `[voice] heard te: "…"` for every voice request.
 
-**Listening** has its own order (`GEMINI_LISTEN_MODELS`): gemini-3.8-flash, then gemini-3.1-flash-lite (twice). gemini-3.5-flash-lite is deliberately not used for listening: in testing it wrote Telugu speech in Malayalam or Devanagari script and "heard" medicines nobody said. If no listening model answers, the customer is asked to try again.
+**Listening** has its own order (`GEMINI_LISTEN_MODELS`): gemini-3.8-flash, gemini-3.1-flash-lite, gemini-3.7-flash, then gemini-3.5-flash-lite as the last resort. 3.5-flash-lite sometimes mishears (in testing it wrote Telugu speech in another script and once heard "Telma 40" as "sugar medicine"), so it is used only when the others are out of quota or overloaded; its result still goes through Check and the see-and-hear Confirm. If no listening model answers, the customer is asked to try again. The app language is only a hint: speaking Tamil with the app in Telugu is detected as Tamil.
 
 ### What to try
 

@@ -24,10 +24,10 @@ export const env = Object.freeze({
   // Tried in order when the main model is overloaded (503) or out of free quota (429).
   // Listening (speech -> words + language) has its own order: in tests on 2 Dec 2026, gemini-3.1-flash-lite
   // identified Telugu, Bengali, Kannada and Hindi reliably where gemini-3.5-flash-lite often mixed them up.
-  // 3.1-flash-lite is listed twice (a second try when it is slow). gemini-3.5-flash-lite is left out on purpose:
-  // in testing it wrote Telugu in Malayalam/Devanagari script and "heard" medicines nobody said. A customer
-  // is better served by "please try again" than by a wrong order.
-  geminiListenModels: (process.env.GEMINI_LISTEN_MODELS ?? "gemini-3.8-flash,gemini-3.1-flash-lite,gemini-3.1-flash-lite").split(",").map((m) => m.trim()).filter(Boolean),
+  // gemini-3.7-flash adds a separate free daily quota. gemini-3.5-flash-lite is the LAST resort (3 Dec 2026: the
+  // other models were out of daily quota or overloaded, so every voice order failed). It sometimes mishears a
+  // medicine or the language, so its result goes through the same Check and see-and-hear Confirm steps.
+  geminiListenModels: (process.env.GEMINI_LISTEN_MODELS ?? "gemini-3.8-flash,gemini-3.1-flash-lite,gemini-3.7-flash,gemini-3.5-flash-lite").split(",").map((m) => m.trim()).filter(Boolean),
   geminiFallbackModels: (process.env.GEMINI_FALLBACK_MODELS ?? "gemini-3.7-flash,gemini-3.5-flash-lite").split(",").map((m) => m.trim()).filter(Boolean),
   // Gemini does the listening, translating and understanding. Without a key the app shows a setup message.
   aiReady: Boolean(geminiApiKey),

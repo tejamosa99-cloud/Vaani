@@ -69,7 +69,7 @@ export function transcribePrompt(lang) {
   // made it write Bengali and Kannada speech in Telugu script.
   const name = (c) => languageInfo(c)?.name ?? c;
   const expected = lang !== "auto-detect"
-    ? `The customer chose ${name(lang)} in the app, so expect ${name(lang)}. Use another language only if the words are clearly not ${name(lang)}.`
+    ? `The app is set to ${name(lang)}, so ${name(lang)} is likely, but many customers speak a different language from the app's. Decide the language only from the words you hear (for example, Tamil speech is Tamil even when the app is in Telugu).`
     : "The language is not known: work it out from the words themselves.";
   return `Transcribe this short voice message from a customer ordering medicines in India.
 ${expected}
