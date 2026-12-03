@@ -43,10 +43,6 @@ export default function RegularMedicines() {
           </article>
           );
         })}
-        <article className="regular card regular-soon" aria-disabled="true">
-          <h3 className="regular-name" lang={h.lang}>{h("checkup")}</h3>
-          <p className="muted" lang={h.lang}>{h("comingV2")}</p>
-        </article>
       </div>
     </section>
   );

@@ -22,7 +22,7 @@ export function nextRefill(history = []) {
     .sort((a, b) => a.daysLeft - b.daysLeft)[0] ?? null;
 }
 
-/** v2 preview on the home page: one refill reminder, "Yes, send" goes straight to the Confirm step. */
+/** On the home page: one refill reminder, "Yes, send" goes straight to the Confirm step. */
 export default function RefillNudge() {
   const { profile, open } = useVaani();
   const h = useHomeText();
@@ -36,7 +36,6 @@ export default function RefillNudge() {
   return (
     <section className="sec">
       <article className="refill card" aria-label="Refill reminder">
-        <span className="refill-tag">{h("preview")}</span>
         <div className="refill-row">
           <div className="refill-art"><MedicinePack product={next.product} width={150} /></div>
           <p className="refill-text" lang={h.lang}>

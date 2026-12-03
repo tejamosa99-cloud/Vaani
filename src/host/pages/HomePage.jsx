@@ -12,6 +12,7 @@ import RegularMedicines from "../components/RegularMedicines.jsx";
 import SampleRequests from "../components/SampleRequests.jsx";
 import AppFooter from "../components/AppFooter.jsx";
 import RefillNudge from "../components/RefillNudge.jsx";
+import LabTests from "../components/LabTests.jsx";
 import InstallApp from "../components/InstallApp.jsx";
 import { useHomeText } from "../homeTexts.js";
 import { CATEGORY_ORDER } from "../config.js";
@@ -52,6 +53,7 @@ export default function HomePage() {
         <InstallApp />
         <RefillNudge />
         <RegularMedicines />
+        <LabTests />
         <SampleRequests />
         <ShopSections {...{ query, setQuery, categories, category, setCategory, error, products, visible, shown, setShown }} />
       </main>

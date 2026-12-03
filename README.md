@@ -33,9 +33,10 @@ She takes Telma 40 (blood pressure), Glycomet 500 (sugar) and Dolo 650 (fever) r
 - **App language** (globe button in the header, next to Log in): all 22 scheduled languages + English, each shown in its own script. Picking one changes the **whole app**: home page, login, cart, and every screen of the ordering sheet (steps, check, confirm, read-aloud text, order placed, family message, camera screens, errors). One language on screen at a time; the English line under each text is gone. Saved on the device (`aarogya.appLanguage`, default English). It also becomes the language she is expected to speak (the sheet's "I will speak in" chip still lets her speak another one). The pharmacist desk stays in English.
   - Texts: `shared/uiTexts.js` (English master copy, ~300 labels) + `shared/texts.js`. Hand-written Telugu/Hindi win; everything else is translated once by Gemini and cached in `server/data/translations/<lang>.json`. `npm run translate` fills all languages ahead of time. **Machine translations need a native speaker's review**, e.g. Telugu "Pharmacist check" first came out as "మందుల బాబు" and was replaced by hand.
   - If the phone has no voice for her language, the Confirm screen still SHOWS the words in her language and says it will read them in English.
-- **Easy Mode** pill next to the name, and **A– / A+** in the header: scales the whole page in 3 steps (1×, 1.15×, 1.3×), saved on the device.
+- **A– / A+** in the header: scales the whole page in 3 steps (1×, 1.15×, 1.3×), saved on the device.
 - **Search** in the Shop filters products as you type (name, generic, category, aliases); its small mic opens the same speak flow.
-- **Refill nudge (v2 preview)**: computed from the last order date × pack size ÷ daily dose, e.g. "Your Telma 40 will run out in about 5 days. Send it again?". "Yes, send" goes straight to Confirm (or to Check if a pharmacist must look first); "Not now" hides it for the day.
+- **Days of tablets left**: each regular medicine card shows "Tablets left for about N days" (red ≤ 3, amber ≤ 7, green after that); none for medicines taken only when needed.
+- **Refill nudge**: computed from the last order date × pack size ÷ daily dose, e.g. "Your Telma 40 will run out in about 5 days. Send it again?". "Yes, send" goes straight to Confirm (or to Check if a pharmacist must look first); "Not now" hides it for the day.
 - **Caregiver view**: "View list" on the son's (simulated) notification opens "Amma's medicines": the order just placed, her regular medicines with last ordered dates and prescription status, and "Notify me for every order" (on by default, saved on the device).
 - **One demo customer**: **Lakshmi garu**, 64, Visakhapatnam (Telugu; son Ravi). All data is made up.
 - The app name comes from `HOST_BRAND.name` in `src/host/config.js` everywhere (header, page titles, the family notification).
@@ -317,4 +318,4 @@ The app's name is in one place: `src/host/config.js`.
 - [ ] Native-speaker review of the machine-translated texts in `server/data/translations/`
 - [ ] Sarvam STT/TTS for low-resource languages (Bodo, Santali, Dogri…) and better voices
 - [ ] Real SMS for login codes, a database for users and orders
-- [ ] Health checkup booking (v2)
+- [ ] Lab tests (v2; preview on the home page): compare the tests usually done for her conditions (from her regular medicines), then book one
