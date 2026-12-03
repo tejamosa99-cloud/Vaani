@@ -118,6 +118,10 @@
 .regular-rx.expired, .regular-rx.todo { background: var(--warn-tint); color: var(--warn); }
 .regular-rx.ok { background: #e3f4e8; color: var(--save); }
 .regular .btn { margin-top: auto; }
+.regular-left { display: inline-flex; align-items: center; gap: 8px; width: fit-content; font-weight: 800; font-size: var(--fs-body, 18px); padding: 6px 12px; border-radius: 10px; margin: 4px 0 8px; }
+.regular-left.ok { background: #e3f4e8; color: var(--save); }
+.regular-left.soon { background: var(--warn-tint); color: var(--warn); }
+.regular-left.low { background: var(--danger-tint); color: var(--danger); }
 .regular-soon { justify-content: center; align-items: center; text-align: center; border-style: dashed; box-shadow: none; opacity: 0.75; min-height: 160px; }
 
 .samples { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 12px; }
