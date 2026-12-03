@@ -161,18 +161,19 @@ export const UI = {
   "home.lab.f.thyroid": "When your doctor asks",
   "home.samplesTitle": "Try a sample",
   "home.samplesSub": "No microphone needed. Each one is sent as text to Gemini, which works out the language and the medicines on its own.",
-  "smp.1.tag": "Telugu · Reorder", "smp.1.mean": "Send my BP tablets again",
-  "smp.2.tag": "Hindi · 2 medicines", "smp.2.mean": "Send my BP and sugar tablets again",
-  "smp.3.tag": "Tamil · New, no prescription", "smp.3.mean": "Send one Vicks VapoRub and two ORS packets",
-  "smp.4.tag": "Bengali · Pharmacist check", "smp.4.mean": "Send my sugar medicine again",
-  "smp.5.tag": "Marathi · Expired prescription", "smp.5.mean": "Send my thyroid tablets",
-  "smp.6.tag": "Kannada · Asks which one", "smp.6.mean": "Send cough syrup",
-  "smp.7.tag": "Punjabi · Tonic + device", "smp.7.mean": "Send one Chyawanprash and one BP machine",
-  "smp.8.tag": "Malayalam · Controlled medicine", "smp.8.mean": "Send sleeping pills",
-  "smp.9.tag": "Gujarati · Emergency", "smp.9.mean": "I have chest pain",
-  "smp.11.tag": "Telugu · Name said wrong", "smp.11.mean": "Send the Delma tablet (she means Telma)",
-  "smp.12.tag": "Hindi · Described, not named", "smp.12.mean": "Send that small white BP tablet",
-  "smp.10.tag": "English · Off-topic", "smp.10.mean": "Tell me a joke",
+  // "Try a sample": what each sample shows (label) and what she says (say), in the app's language (src/vaani/constants/samples.js)
+  "smp.1.label": "Reorder", "smp.1.say": "Send my BP tablets again",
+  "smp.2.label": "2 medicines", "smp.2.say": "Send my BP and sugar tablets again",
+  "smp.3.label": "New, no prescription", "smp.3.say": "Send one Vicks VapoRub and two ORS packets",
+  "smp.4.label": "Pharmacist check", "smp.4.say": "Send my sugar medicine again",
+  "smp.5.label": "Expired prescription", "smp.5.say": "Send my thyroid tablets",
+  "smp.6.label": "Asks which one", "smp.6.say": "Send cough syrup",
+  "smp.7.label": "Tonic + device", "smp.7.say": "Send one Chyawanprash and one BP machine",
+  "smp.8.label": "Controlled medicine", "smp.8.say": "Send sleeping pills",
+  "smp.9.label": "Emergency", "smp.9.say": "I have chest pain",
+  "smp.11.label": "Name said wrong", "smp.11.say": "Send the Delma tablet",
+  "smp.12.label": "Described, not named", "smp.12.say": "Send that small white BP tablet",
+  "smp.10.label": "Off-topic", "smp.10.say": "Tell me a joke",
 
   // ---------- Home: shop and cart ----------
   "home.shop": "Shop",
@@ -443,6 +444,10 @@ export const UI = {
 /** Telugu labels written by hand (the machine translation got these wrong). */
 export const UI_TE = {
   ...firstLaunchIn("te"),
+  "smp.1.label": "మళ్ళీ ఆర్డర్", "smp.2.label": "2 మందులు", "smp.3.label": "కొత్తది, ప్రిస్క్రిప్షన్ అవసరం లేదు",
+  "smp.4.label": "ఫార్మసిస్ట్ తనిఖీ", "smp.5.label": "గడువు ముగిసిన ప్రిస్క్రిప్షన్", "smp.6.label": "ఏది కావాలో అడుగుతుంది",
+  "smp.7.label": "టానిక్ + పరికరం", "smp.8.label": "నియంత్రిత మందు", "smp.9.label": "అత్యవసరం",
+  "smp.11.label": "పేరు తప్పుగా చెప్పారు", "smp.12.label": "పేరు చెప్పకుండా వివరించారు", "smp.10.label": "సంబంధం లేని మాట",
   "ui.exampleSay": "నా BP మాత్రలు మళ్ళీ పంపండి",
   "home.showStrip": "స్ట్రిప్ చూపించండి",
   "ui.pharmacistCheck": "ఫార్మసిస్ట్ తనిఖీ",
@@ -487,6 +492,10 @@ export const UI_TE = {
 /** Hindi labels that were already hand-written for the home screen (Kamla ji). */
 export const UI_HI = {
   ...firstLaunchIn("hi"),
+  "smp.1.label": "दोबारा ऑर्डर", "smp.2.label": "2 दवाइयाँ", "smp.3.label": "नई, पर्चे की ज़रूरत नहीं",
+  "smp.4.label": "फ़ार्मासिस्ट जाँच", "smp.5.label": "पर्चे की तारीख़ निकल गई", "smp.6.label": "पूछता है कौन-सी",
+  "smp.7.label": "टॉनिक + मशीन", "smp.8.label": "नियंत्रित दवा", "smp.9.label": "इमरजेंसी",
+  "smp.11.label": "नाम ग़लत बोला", "smp.12.label": "नाम नहीं, बस बताया", "smp.10.label": "बेमतलब की बात",
   "home.installTitle": "आरोग्य को अपने फ़ोन की होम स्क्रीन पर रखिए",
   "home.installSub": "बाकी ऐप की तरह एक बार छूकर खोलिए।",
   "home.installBtn": "होम स्क्रीन पर जोड़ें",

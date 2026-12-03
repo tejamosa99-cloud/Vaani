@@ -10,7 +10,7 @@ const VaaniContext = createContext(null);
  * open() starts the flow in one of these ways:
  *   open({ autoStart: true })                       start listening straight away
  *   open({ file })                                  read a prescription photo / PDF
- *   open({ sample: { text, lang, meaning } })       a typed sample (no microphone needed)
+ *   open({ sample: { id, text, lang } })            a typed sample (no microphone needed)
  *   open({ reorder: [{ productId, qtyStrips }] })   "Order again" from a medicine card
  *   open({ reorder: [...], toConfirm: true })      refill nudge: straight to Confirm if no pharmacist check is needed
  *   open({ scanFile })                              "Show the strip": a camera photo (preview first)
