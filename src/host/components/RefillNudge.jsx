@@ -5,25 +5,20 @@ import { MedicinePack } from "../../ui/PillArt.jsx";
 import { storage } from "../../services/storage.js";
 import { getDemoUser } from "../demoUser.js";
 import { useHomeText } from "../homeTexts.js";
+import { daysLeft } from "../refill.js";
 
-const DAY = 86_400_000;
 const SHOW_WITHIN_DAYS = 7;
 const todayIso = () => new Date().toISOString().slice(0, 10);
 
 /**
- * When does each regular medicine run out? last order date + (packs × tablets per pack ÷ tablets per day).
+ * The regular medicine that runs out first (see daysLeft).
  * Only medicines she can order straight away (prescription verified, or none needed) are suggested.
  */
 export function nextRefill(history = []) {
-  const now = Date.now();
   return history
-    .filter((h) => h.tabletsPerDay && h.product?.tabletsPerPack && ["verified", "not_needed"].includes(h.prescription?.status))
-    .map((h) => {
-      const days = (h.usualQtyStrips * h.product.tabletsPerPack) / h.tabletsPerDay;
-      const runsOut = Date.parse(`${h.lastOrdered}T12:00:00`) + days * DAY;
-      return { ...h, daysLeft: Math.max(0, Math.round((runsOut - now) / DAY)) };
-    })
-    .filter((h) => h.daysLeft <= SHOW_WITHIN_DAYS)
+    .filter((h) => ["verified", "not_needed"].includes(h.prescription?.status))
+    .map((h) => ({ ...h, daysLeft: daysLeft(h) }))
+    .filter((h) => h.daysLeft !== null && h.daysLeft <= SHOW_WITHIN_DAYS)
     .sort((a, b) => a.daysLeft - b.daysLeft)[0] ?? null;
 }
 

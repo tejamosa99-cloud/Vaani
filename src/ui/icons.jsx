@@ -21,6 +21,7 @@ export const UserIcon = ({ size = 24 }) => svg(size, <><circle cx="12" cy="8" r=
 export const LogoutIcon = ({ size = 24 }) => svg(size, <><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" /><path d="M16 17l5-5-5-5M21 12H9" /></>);
 export const ShieldCheckIcon = ({ size = 24 }) => svg(size, <><path d="M12 2.5 4 5.5v6c0 5 3.4 8.7 8 10 4.6-1.3 8-5 8-10v-6z" /><path d="m8.5 12 2.5 2.5 4.5-5" /></>);
 export const PharmacistIcon = ({ size = 24 }) => svg(size, <><circle cx="12" cy="7" r="4" /><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7" /><path d="M12 15.5v4M10 17.5h4" /></>);
+export const ClockIcon = ({ size = 24 }) => svg(size, <><circle cx="12" cy="12" r="9.5" /><path d="M12 7v5l3.5 2" /></>);
 export const CameraIcon = ({ size = 24 }) => svg(size, <><path d="M3 8.5a2 2 0 0 1 2-2h2.6l1.6-2.5h5.6l1.6 2.5H19a2 2 0 0 1 2 2V18a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" /><circle cx="12" cy="13" r="3.8" /></>);
 export const PhoneIcon = ({ size = 24 }) => svg(size, <><rect x="6" y="2" width="12" height="20" rx="2.5" /><path d="M11 18h2" /></>);
 

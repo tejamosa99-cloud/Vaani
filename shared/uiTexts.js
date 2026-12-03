@@ -121,6 +121,9 @@ export const UI = {
   "home.regularTitle": "Your regular medicines",
   "home.regularSub": "From your past orders · demo profile: {who}",
   "home.usually": "Usually {qty} {unit} · last ordered {date}",
+  "home.daysLeft": "Tablets left for about {n} days",
+  "home.dayLeft": "Tablets left for about 1 day",
+  "home.runsOutToday": "Tablets run out today",
   "home.rxExpired": "Prescription expired",
   "home.rxVerified": "Verified till {date}",
   "home.rxTodo": "Pharmacist check needed",
@@ -417,6 +420,9 @@ export const UI_TE = {
   "home.installTitle": "ఆరోగ్యను మీ ఫోన్ హోమ్ స్క్రీన్‌పై పెట్టుకోండి",
   "home.installSub": "ఇతర యాప్‌ల లాగే ఒక్క టచ్‌తో తెరవండి.",
   "home.installBtn": "హోమ్ స్క్రీన్‌కు జోడించండి",
+  "home.daysLeft": "మాత్రలు సుమారు {n} రోజులకు సరిపడా ఉన్నాయి",
+  "home.dayLeft": "మాత్రలు సుమారు 1 రోజుకు సరిపడా ఉన్నాయి",
+  "home.runsOutToday": "మాత్రలు ఈరోజే అయిపోతున్నాయి",
 };
 
 /** Hindi labels that were already hand-written for the home screen (Kamla ji). */
@@ -442,6 +448,7 @@ export const UI_HI = {
   "home.regularTitle": "आपकी रोज़ की दवाइयाँ",
   "home.regularSub": "आपके पिछले ऑर्डर से · डेमो प्रोफ़ाइल: {who}",
   "home.usually": "आम तौर पर {qty} {unit} · पिछला ऑर्डर {date}",
+  "home.daysLeft": "लगभग {n} दिन की गोलियाँ बची हैं", "home.dayLeft": "लगभग 1 दिन की गोलियाँ बची हैं", "home.runsOutToday": "गोलियाँ आज ख़त्म हो रही हैं",
   "home.rxExpired": "पर्चे की तारीख़ निकल गई", "home.rxVerified": "{date} तक जाँचा हुआ", "home.rxTodo": "फ़ार्मासिस्ट की जाँच ज़रूरी",
   "home.orderAgain": "फिर से मँगाएँ", "home.checkup": "हेल्थ चेकअप बुक करें", "home.comingV2": "v2 में आ रहा है",
   "home.samplesTitle": "एक नमूना आज़माएँ",
