@@ -63,7 +63,6 @@ export default function Header({ onCartClick }) {
         <div className="hd-logo">
           <LogoMark />
           <span>{HOST_BRAND.name}</span>
-          <span className="hd-easy" lang={h.lang}>{h("easyMode")}</span>
         </div>
         <div className="hd-actions">
           <TextSize smallerLabel={h("textSmaller")} biggerLabel={h("textBigger")} />
