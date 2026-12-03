@@ -6,7 +6,7 @@ import { needsPharmacist } from "./RxStatus.jsx";
 import Bilingual from "./Bilingual.jsx";
 import PrescriptionPicker from "./PrescriptionPicker.jsx";
 
-const PHARMACIST_DESK = "/pharmacist.html";
+const PHARMACIST_DESK = "/pharmacist-desk.html";
 const REASON_TEXT = { unclear: "rejectUnclear", expired: "rejectExpired", mismatch: "rejectMismatch", call: "rejectCall" };
 
 function useSecondsSince(iso) {

@@ -108,7 +108,7 @@ On the **Check** step every medicine shows its prescription status:
 | Not a prescription medicine | "No prescription needed" |
 
 ```
- Customer's phone                                   Pharmacist desk (/pharmacist.html)
+ Customer's phone                                   Pharmacist desk (/pharmacist-desk.html)
  ────────────────                                   ──────────────────────────────────
  [Get it checked by a pharmacist] ──► queue (chime, oldest first)
  "Sent. Please wait."  0:04                        opens it ──► phone: "Sunita R. is checking"
@@ -143,6 +143,35 @@ Special screens that interrupt the flow:
 | Unclear ("send my tablets") | **One** question with two big answer buttons |
 
 "Call me instead" is on every screen. "Show AI reasoning" opens the model's raw answer next to what the code decided, which is useful in the interview.
+
+## Pharmacist view (demo): `/pharmacist`
+
+What the pharmacist sees and does when an order comes in, for showing how Aarogya could plug into Tata 1mg's pharmacy. Desktop layout, English only; the customer's messages are in her language. Open it from the **Pharmacist view** link in the customer app's footer (next to **Restart demo**). It is a front-end demo: the queue, saved prescriptions and activity log live in this browser's localStorage (`aarogya.pharmacistView.v1`). The live, PIN-protected desk for the customer's "Get it checked by a pharmacist" button is still at `/pharmacist-desk.html`.
+
+- **Order queue**, two tabs: **New prescriptions – full check** and **Reorders – quick check**. Each card: patient, age, language, waiting time, status (Ready to confirm / Needs review / On hold – waiting for customer).
+- **Full check** (first orders): the prescription on the left (for a non-English one, the AI's English translation beside it), what the AI read on the right as editable fields with its confidence (low ones highlighted, ticked or corrected before Approve), the customer's order against the prescription (medicines not on it are flagged). **Approve and save prescription** saves a record with a valid-until date (prescription date + longest duration); reorders are checked against it. **Put on hold** takes ONE reason from a fixed list.
+- **Quick check** (reorders): her words (original + English), the medicine Aarogya matched, and 5 AI pre-checks (same medicine and strength, within the doctor's duration "Day 62 of 90", not too early, not controlled, she confirmed after seeing and hearing). All green: one **Confirm reorder** button. Anything red: no Confirm, only **Needs review** with the reason list, or **Send to full check** (always for new or controlled medicines).
+- **What the customer sees** after every decision: the fixed message in her language (`pv.*` in `shared/uiTexts.js`, en/te/hi hand-written), one big next-step button, and ▶ Play (the app's read-aloud). The pharmacist never types a message to the customer.
+- **Activity** on every order: who, when, what, why. The AI never approves anything; only the pharmacist's buttons change an order.
+- **Live orders**: an order placed in the customer app in the same browser appears at the top of the right tab, tagged **New** (prescription medicines only; a prescription photo goes to the full check with what the AI read).
+- **Demo controls**: **Demo: split view** shows the customer app (phone width) and the pharmacist view side by side, so a reorder goes from Lakshmi garu to the pharmacist's one-tap confirm live. **Reset demo** here, or **Restart demo** in the customer app, puts the queue back to the seeded state.
+
+Seeded scenarios (made-up clinics, doctors and patients; registration numbers like `DEMO-12345`; every slip says "SAMPLE – NOT A REAL PRESCRIPTION"):
+
+| | Scenario | Expected |
+|---|---|---|
+| A1 | Clear printed prescription, all high confidence | Approve |
+| A2 | Blurry photo, dose not readable | Hold: Dose not readable ("Take photo again") |
+| A3 | No registration number | Hold: Registration number missing ("Talk to a 1mg doctor") |
+| A4 | Ordered a medicine that is not on the prescription | Flagged; hold: Medicine not on prescription |
+| A5 | Handwritten Telugu prescription | English translation beside it; approve after checking the 2 unsure fields |
+| B1 | Lakshmi garu, Telma 40, day 62 of 90 | All green, one-tap confirm |
+| B2 | Prescription duration over | Red; "Please see your doctor" in Telugu + 1mg doctor |
+| B3 | Asked for 80 mg, prescription says 40 mg | Red, needs review |
+| B4 | Medicine not in her past orders | Send to full check |
+| B5 | Last order 10 days ago, 30-day supply | Red, early refill |
+
+Code: `pharmacist/index.html` + `src/pharmacist-view/` (scenarios.js = seeded data, logic.js = pre-checks and status, actions.js = the pharmacist's actions + activity log, store.js = shared demo store, live.js = orders from the customer app).
 
 ## Safety: the AI suggests, code decides
 
@@ -179,7 +208,7 @@ Without a key the server starts, but every AI step answers "The AI is not set up
 ### What to try
 
 0. **Pharmacist check (best demo, two windows side by side):**
-   - Open http://localhost:5173 and http://localhost:5173/pharmacist.html (PIN 2468).
+   - Open http://localhost:5173 and http://localhost:5173/pharmacist-desk.html (PIN 2468).
    - In the app, tap the sample *"मेरी बीपी और शुगर की गोलियाँ फिर से भेज दो"*. Telma shows "verified till …" and Glycomet shows "not checked yet".
    - Tap **Get it checked by a pharmacist**.
    - On the desk, open the request (the phone now shows "Sunita R. is checking"), tick the checks, then **Verify**.
@@ -299,7 +328,8 @@ server/
                  customer.js (Lakshmi garu, her prescriptions, the demo pharmacist)
 shared/          languages.js (22 scheduled languages + English), texts.js (English source + reviewed Telugu/Hindi)
 src/
-  pharmacist/    the pharmacist desk (second page: pharmacist.html)
+  pharmacist/    the live pharmacist desk (page: pharmacist-desk.html)
+  pharmacist-view/ the pharmacist view demo (page: pharmacist/index.html, served at /pharmacist)
   host/          the app around the feature: header, voice hero, regular medicines, samples, shop, cart
   vaani/         the ordering feature (internal module name): provider, state machine (hooks/useVaaniOrder.js), screens, i18n, tts/, speech/, scan/ (photo resize)
   ui/            illustrations (animated people per health need), pill art, icons

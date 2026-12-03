@@ -414,10 +414,14 @@ export function useVaaniOrder(profile) {
     try {
       setPlaced(await vaaniApi.placeOrder(lines, source));
       setStatus("success");
+      // Demo: the order also lands in the pharmacist view's queue (same browser). Never blocks or breaks ordering.
+      import("../../pharmacist-view/live.js")
+        .then(({ sendToPharmacist }) => sendToPharmacist({ lines, source, result, upload, profile, appLang: getAppLang() }))
+        .catch(() => {});
     } catch (e) {
       failFrom(e, { title: "err.notPlaced", detail: "err.tryOrCall" });
     }
-  }, [lines, source, failFrom]);
+  }, [lines, source, failFrom, result, upload, profile]);
 
   const reset = useCallback(() => {
     setStatus("idle");

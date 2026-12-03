@@ -9,5 +9,5 @@ if (!env.aiReady) {
 }
 app.listen(env.port, () => {
   console.log(`Backend listening on :${env.port}`);
-  console.log(`Pharmacist desk: http://localhost:5173/pharmacist.html${env.pharmacistPin === "2468" ? " (demo PIN 2468)" : ""}`);
+  console.log(`Pharmacist desk: http://localhost:5173/pharmacist-desk.html${env.pharmacistPin === "2468" ? " (demo PIN 2468)" : ""}`);
 });
